@@ -1,0 +1,4 @@
+# Optional for local model reruns. Reporting can replay saved answers without these.
+torch>=2.4
+transformers>=4.51,<6
+sentence-transformers>=4,<7

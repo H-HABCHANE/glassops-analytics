@@ -1,0 +1,1813 @@
+response_id,opportunity_id,score,comment
+F0000,O01351,9,The samples helped us win the specification.
+F0001,O06876,6,Our delivery arrived after the installation date.
+F0002,O06502,8,The panels look great.
+F0003,O06861,9,Excellent glass finish.
+F0004,O04429,10,The billing team resolved our query.
+F0005,O04511,9,The samples helped us win the specification.
+F0006,O04083,10,Our contact explained the options.
+F0007,O04445,10,The truck arrived as promised.
+F0008,O00262,9,Excellent glass finish.
+F0009,O01853,5,We are still waiting for a sample.
+F0010,O00166,4,We expected more.
+F0011,O01955,10,Delivery was on time.
+F0012,O06450,10,Support found a solution.
+F0013,O02698,5,The truck missed our time slot.
+F0014,O02776,7,The truck arrived as promised.
+F0015,O04556,10,Excellent glass finish.
+F0016,O07150,5,We found defects on the glass.
+F0017,O05384,9,The panels look great.
+F0018,O01790,8,Excellent glass finish.
+F0019,O03181,8,The truck arrived as promised.
+F0020,O01467,7,The billing team resolved our query.
+F0021,O03083,2,We found defects on the glass.
+F0022,O03523,9,The sample matched the order.
+F0023,O02687,7,Support found a solution.
+F0024,O01613,7,Delivery was on time.
+F0025,O04704,10,The billing team resolved our query.
+F0026,O05564,9,The samples helped us win the specification.
+F0027,O03451,10,The billing team resolved our query.
+F0028,O06805,8,The samples helped us win the specification.
+F0029,O01355,7,Our contact explained the options.
+F0030,O05348,9,Clear invoice and easy reconciliation.
+F0031,O02808,7,Excellent glass finish.
+F0032,O00330,8,The samples helped us win the specification.
+F0033,O05232,9,The samples helped us win the specification.
+F0034,O06899,9,The billing team resolved our query.
+F0035,O01822,8,The samples helped us win the specification.
+F0036,O05057,10,Thank you.
+F0037,O02575,5,Our delivery arrived after the installation date.
+F0038,O00665,9,The truck arrived as promised.
+F0039,O00271,7,The sample matched the order.
+F0040,O03924,7,Our contact explained the options.
+F0041,O04781,9,The samples helped us win the specification.
+F0042,O06662,9,Our contact explained the options.
+F0043,O00475,7,We could track our shipment.
+F0044,O06356,7,The sample matched the order.
+F0045,O05554,4,The invoice included an unexpected fee.
+F0046,O05262,9,The samples helped us win the specification.
+F0047,O04998,10,The billing team resolved our query.
+F0048,O00540,8,The billing team resolved our query.
+F0049,O02644,8,The truck arrived as promised.
+F0050,O01754,7,Support found a solution.
+F0051,O03513,5,The panels had scratches.
+F0052,O05122,8,The truck arrived as promised.
+F0053,O01781,4,Our delivery arrived after the installation date.
+F0054,O03999,9,The billing team resolved our query.
+F0055,O06972,10,The panels look great.
+F0056,O02859,8,The panels look great.
+F0057,O04307,9,The truck arrived as promised.
+F0058,O00202,10,The sample matched the order.
+F0059,O05172,10,Excellent glass finish.
+F0060,O02652,4,Our delivery arrived after the installation date.
+F0061,O01266,8,Our contact explained the options.
+F0062,O01383,3,The sample was the wrong shade.
+F0063,O04602,10,The panels look great.
+F0064,O06558,7,Support found a solution.
+F0065,O04377,9,Excellent glass finish.
+F0066,O05611,9,The truck arrived as promised.
+F0067,O06457,6,Support took too long to reply.
+F0068,O05281,10,The truck arrived as promised.
+F0069,O01488,8,Support found a solution.
+F0070,O02561,9,Our contact explained the options.
+F0071,O02259,10,The panels look great.
+F0072,O02819,7,The sample matched the order.
+F0073,O02480,9,Delivery was on time.
+F0074,O06084,7,We could track our shipment.
+F0075,O02287,5,Our contact never returned the call.
+F0076,O06171,9,The panels look great.
+F0077,O03519,9,The truck arrived as promised.
+F0078,O06554,8,Clear invoice and easy reconciliation.
+F0079,O04795,5,Our contact never returned the call.
+F0080,O05718,10,The panels look great.
+F0081,O04881,10,Support found a solution.
+F0082,O03510,9,The sample matched the order.
+F0083,O00314,10,Clear invoice and easy reconciliation.
+F0084,O01403,3,We were billed twice.
+F0085,O05765,6,The panels had scratches.
+F0086,O06344,1,The shipment was delayed again.
+F0087,O00587,9,We could track our shipment.
+F0088,O01652,9,The panels look great.
+F0089,O04877,10,The sample matched the order.
+F0090,O01440,6,We are still waiting for a sample.
+F0091,O03108,10,We could track our shipment.
+F0092,O02425,2,The panels had scratches.
+F0093,O04896,10,Our contact explained the options.
+F0094,O02803,10,Delivery was on time.
+F0095,O05052,10,The sample matched the order.
+F0096,O00552,10,Support found a solution.
+F0097,O01689,2,The truck missed our time slot.
+F0098,O05730,9,The billing team resolved our query.
+F0099,O00773,7,Support found a solution.
+F0100,O00678,9,Our contact explained the options.
+F0101,O02518,9,The truck arrived as promised.
+F0102,O00023,9,Excellent glass finish.
+F0103,O05134,6,We found defects on the glass.
+F0104,O03141,8,The panels look great.
+F0105,O01468,8,We could track our shipment.
+F0106,O01152,10,We could track our shipment.
+F0107,O03337,9,The panels look great.
+F0108,O02651,9,Our contact explained the options.
+F0109,O03077,8,The billing team resolved our query.
+F0110,O01902,8,The sample matched the order.
+F0111,O00884,1,We found defects on the glass.
+F0112,O00534,9,Delivery was on time.
+F0113,O02871,10,Excellent glass finish.
+F0114,O01354,10,Excellent glass finish.
+F0115,O03394,9,The samples helped us win the specification.
+F0116,O01076,9,Clear invoice and easy reconciliation.
+F0117,O06424,7,The panels look great.
+F0118,O05398,9,The samples helped us win the specification.
+F0119,O05922,9,The sample matched the order.
+F0120,O01075,10,Our contact explained the options.
+F0121,O00961,10,Delivery was on time.
+F0122,O05449,5,The invoice included an unexpected fee.
+F0123,O05389,9,Delivery was on time.
+F0124,O04226,10,Delivery was on time.
+F0125,O02274,8,The samples helped us win the specification.
+F0126,O06438,1,Our contact never returned the call.
+F0127,O06821,8,The samples helped us win the specification.
+F0128,O02607,10,The panels look great.
+F0129,O03809,1,The shipment was delayed again.
+F0130,O00588,8,The truck arrived as promised.
+F0131,O02014,3,We found defects on the glass.
+F0132,O06825,8,The panels look great.
+F0133,O01756,7,Support found a solution.
+F0134,O04379,7,Excellent glass finish.
+F0135,O04110,10,The truck arrived as promised.
+F0136,O03518,10,Our contact explained the options.
+F0137,O04394,9,Delivery was on time.
+F0138,O02901,7,Clear invoice and easy reconciliation.
+F0139,O01147,5,We found defects on the glass.
+F0140,O00267,10,Clear invoice and easy reconciliation.
+F0141,O00213,10,Support found a solution.
+F0142,O05572,8,The panels look great.
+F0143,O06260,9,The panels look great.
+F0144,O00198,9,Excellent glass finish.
+F0145,O02932,9,The sample matched the order.
+F0146,O01910,9,Support found a solution.
+F0147,O06928,9,The billing team resolved our query.
+F0148,O00286,9,The sample matched the order.
+F0149,O00586,9,Thank you.
+F0150,O04713,10,We could track our shipment.
+F0151,O06556,9,The samples helped us win the specification.
+F0152,O02802,9,The sample matched the order.
+F0153,O05088,9,The samples helped us win the specification.
+F0154,O00538,9,The panels look great.
+F0155,O01161,4,The shipment was delayed again.
+F0156,O02637,3,Our contact never returned the call.
+F0157,O05518,4,The truck missed our time slot.
+F0158,O06173,7,We could track our shipment.
+F0159,O04920,8,The billing team resolved our query.
+F0160,O03429,8,The panels look great.
+F0161,O00547,10,Clear invoice and easy reconciliation.
+F0162,O05044,7,The billing team resolved our query.
+F0163,O04023,9,The samples helped us win the specification.
+F0164,O03255,8,Delivery was on time.
+F0165,O02774,10,The samples helped us win the specification.
+F0166,O01196,9,Excellent glass finish.
+F0167,O06121,7,The sample matched the order.
+F0168,O04389,9,The truck arrived as promised.
+F0169,O00667,7,The panels look great.
+F0170,O00620,10,The sample matched the order.
+F0171,O04189,3,The sample was the wrong shade.
+F0172,O05233,10,The billing team resolved our query.
+F0173,O00965,10,Excellent glass finish.
+F0174,O01639,9,The samples helped us win the specification.
+F0175,O02809,7,The samples helped us win the specification.
+F0176,O04589,10,Delivery was on time.
+F0177,O07129,10,Our contact explained the options.
+F0178,O06740,10,The billing team resolved our query.
+F0179,O03409,5,Our contact never returned the call.
+F0180,O04776,10,The billing team resolved our query.
+F0181,O00815,9,The truck arrived as promised.
+F0182,O02396,8,Support found a solution.
+F0183,O03033,3,We expected more.
+F0184,O03545,10,The billing team resolved our query.
+F0185,O07186,9,The sample matched the order.
+F0186,O05323,7,The panels look great.
+F0187,O05358,10,The samples helped us win the specification.
+F0188,O03913,7,Excellent glass finish.
+F0189,O04546,10,Our contact explained the options.
+F0190,O02678,3,The sample was the wrong shade.
+F0191,O03237,8,We could track our shipment.
+F0192,O05173,10,Clear invoice and easy reconciliation.
+F0193,O00963,10,The billing team resolved our query.
+F0194,O04397,10,The samples helped us win the specification.
+F0195,O05171,7,Excellent glass finish.
+F0196,O06896,8,The panels look great.
+F0197,O02997,10,Clear invoice and easy reconciliation.
+F0198,O03506,10,The samples helped us win the specification.
+F0199,O02721,7,The truck arrived as promised.
+F0200,O00433,3,We were billed twice.
+F0201,O02177,1,Our delivery arrived after the installation date.
+F0202,O06562,9,Support found a solution.
+F0203,O00605,9,The billing team resolved our query.
+F0204,O01228,9,Excellent glass finish.
+F0205,O03778,7,The panels look great.
+F0206,O01394,2,Our delivery arrived after the installation date.
+F0207,O03324,7,The sample matched the order.
+F0208,O04708,10,Our contact explained the options.
+F0209,O03620,10,The sample matched the order.
+F0210,O04010,10,The sample matched the order.
+F0211,O06126,9,The samples helped us win the specification.
+F0212,O06969,7,The panels look great.
+F0213,O05446,6,The truck missed our time slot.
+F0214,O02218,8,We could track our shipment.
+F0215,O06258,8,Excellent glass finish.
+F0216,O00816,9,Thank you.
+F0217,O07059,5,We were billed twice.
+F0218,O06314,8,Our contact explained the options.
+F0219,O05594,10,Our contact explained the options.
+F0220,O04333,9,Excellent glass finish.
+F0221,O03277,8,Excellent glass finish.
+F0222,O06560,8,Delivery was on time.
+F0223,O06420,7,The sample matched the order.
+F0224,O01247,7,The samples helped us win the specification.
+F0225,O05655,10,Delivery was on time.
+F0226,O02313,10,The panels look great.
+F0227,O00652,4,The sample was the wrong shade.
+F0228,O02907,9,We could track our shipment.
+F0229,O06048,10,Our contact explained the options.
+F0230,O06575,10,The billing team resolved our query.
+F0231,O00183,9,Support found a solution.
+F0232,O04656,10,The billing team resolved our query.
+F0233,O01776,7,The panels look great.
+F0234,O04790,9,Our contact explained the options.
+F0235,O04645,10,The billing team resolved our query.
+F0236,O02622,7,We could track our shipment.
+F0237,O04590,9,Excellent glass finish.
+F0238,O05491,8,Support found a solution.
+F0239,O00842,9,Excellent glass finish.
+F0240,O00443,3,The truck missed our time slot.
+F0241,O01950,7,The truck arrived as promised.
+F0242,O03406,6,The sample was the wrong shade.
+F0243,O03514,8,Support found a solution.
+F0244,O03149,9,The sample matched the order.
+F0245,O04773,8,Delivery was on time.
+F0246,O05987,4,The shipment was delayed again.
+F0247,O01208,9,The sample matched the order.
+F0248,O02896,10,Thank you.
+F0249,O05133,5,The sample was the wrong shade.
+F0250,O05435,9,The truck arrived as promised.
+F0251,O00258,7,Clear invoice and easy reconciliation.
+F0252,O05931,10,Excellent glass finish.
+F0253,O02787,7,Excellent glass finish.
+F0254,O02828,7,Thank you.
+F0255,O01396,9,Thank you.
+F0256,O03410,5,Support took too long to reply.
+F0257,O02293,9,Support found a solution.
+F0258,O02605,9,The sample matched the order.
+F0259,O03402,10,Support found a solution.
+F0260,O02203,7,The sample matched the order.
+F0261,O04949,8,Clear invoice and easy reconciliation.
+F0262,O00235,10,The sample matched the order.
+F0263,O04232,8,Excellent glass finish.
+F0264,O06416,9,Delivery was on time.
+F0265,O05979,10,Delivery was on time.
+F0266,O05695,9,The samples helped us win the specification.
+F0267,O03137,3,The truck missed our time slot.
+F0268,O06088,7,The panels look great.
+F0269,O02514,7,Delivery was on time.
+F0270,O03695,2,The shipment was delayed again.
+F0271,O03569,4,Our delivery arrived after the installation date.
+F0272,O00082,10,Our contact explained the options.
+F0273,O00106,4,The shipment was delayed again.
+F0274,O04237,10,Delivery was on time.
+F0275,O05388,9,Our contact explained the options.
+F0276,O05315,7,Clear invoice and easy reconciliation.
+F0277,O05872,10,Our contact explained the options.
+F0278,O06056,9,The truck arrived as promised.
+F0279,O03110,7,Our contact explained the options.
+F0280,O01338,8,Excellent glass finish.
+F0281,O01655,3,The shipment was delayed again.
+F0282,O01711,9,The panels look great.
+F0283,O06548,10,The panels look great.
+F0284,O06064,9,Our contact explained the options.
+F0285,O01272,2,The invoice included an unexpected fee.
+F0286,O06476,9,The panels look great.
+F0287,O05943,6,Our contact never returned the call.
+F0288,O03284,10,Our contact explained the options.
+F0289,O04211,10,Delivery was on time.
+F0290,O06191,9,The truck arrived as promised.
+F0291,O01799,10,We could track our shipment.
+F0292,O06528,9,Excellent glass finish.
+F0293,O03762,10,Support found a solution.
+F0294,O05484,9,The panels look great.
+F0295,O01617,7,Support found a solution.
+F0296,O01690,4,Our contact never returned the call.
+F0297,O06700,8,Excellent glass finish.
+F0298,O02245,10,Support found a solution.
+F0299,O02365,5,Our delivery arrived after the installation date.
+F0300,O07111,9,Our contact explained the options.
+F0301,O00300,10,The samples helped us win the specification.
+F0302,O00979,7,The samples helped us win the specification.
+F0303,O02052,5,We are still waiting for a sample.
+F0304,O03488,9,The panels look great.
+F0305,O03070,10,Delivery was on time.
+F0306,O02628,7,Delivery was on time.
+F0307,O04062,4,The sample was the wrong shade.
+F0308,O06720,10,The sample matched the order.
+F0309,O05535,8,Support found a solution.
+F0310,O06066,3,The shipment was delayed again.
+F0311,O05403,9,The samples helped us win the specification.
+F0312,O05879,10,Support found a solution.
+F0313,O02827,9,The samples helped us win the specification.
+F0314,O03082,10,We could track our shipment.
+F0315,O03656,9,Clear invoice and easy reconciliation.
+F0316,O00358,8,The billing team resolved our query.
+F0317,O05621,7,The billing team resolved our query.
+F0318,O02337,7,Delivery was on time.
+F0319,O00895,10,We could track our shipment.
+F0320,O02603,8,Our contact explained the options.
+F0321,O01051,5,Support took too long to reply.
+F0322,O02435,10,Excellent glass finish.
+F0323,O01839,1,The invoice included an unexpected fee.
+F0324,O05211,9,Clear invoice and easy reconciliation.
+F0325,O02440,9,The panels look great.
+F0326,O03282,8,Our contact explained the options.
+F0327,O02952,1,The truck missed our time slot.
+F0328,O00901,7,The panels look great.
+F0329,O05493,7,Thank you.
+F0330,O06677,9,Support found a solution.
+F0331,O04113,7,The sample matched the order.
+F0332,O05832,9,Support found a solution.
+F0333,O04409,10,The billing team resolved our query.
+F0334,O06402,10,The samples helped us win the specification.
+F0335,O02569,10,Our contact explained the options.
+F0336,O01092,7,The samples helped us win the specification.
+F0337,O02448,10,The panels look great.
+F0338,O03001,7,Support found a solution.
+F0339,O06593,5,The sample was the wrong shade.
+F0340,O02697,9,Support found a solution.
+F0341,O05222,10,The sample matched the order.
+F0342,O00850,8,We could track our shipment.
+F0343,O02272,7,We could track our shipment.
+F0344,O04693,10,The samples helped us win the specification.
+F0345,O03380,10,Delivery was on time.
+F0346,O03607,10,The samples helped us win the specification.
+F0347,O02490,10,Clear invoice and easy reconciliation.
+F0348,O05444,10,Clear invoice and easy reconciliation.
+F0349,O01214,9,Clear invoice and easy reconciliation.
+F0350,O06638,5,The shipment was delayed again.
+F0351,O02121,9,Delivery was on time.
+F0352,O05970,10,Excellent glass finish.
+F0353,O04308,9,The samples helped us win the specification.
+F0354,O00155,9,The panels look great.
+F0355,O05374,10,Delivery was on time.
+F0356,O06723,8,Our contact explained the options.
+F0357,O01142,10,Our contact explained the options.
+F0358,O01802,9,Clear invoice and easy reconciliation.
+F0359,O05846,10,Our contact explained the options.
+F0360,O03532,8,The billing team resolved our query.
+F0361,O01546,9,Support found a solution.
+F0362,O00574,7,Delivery was on time.
+F0363,O00928,7,Delivery was on time.
+F0364,O03615,9,Excellent glass finish.
+F0365,O01434,8,We could track our shipment.
+F0366,O01283,10,The samples helped us win the specification.
+F0367,O00211,9,The panels look great.
+F0368,O00583,5,We expected more.
+F0369,O05245,8,The panels look great.
+F0370,O06657,7,Excellent glass finish.
+F0371,O04417,9,We could track our shipment.
+F0372,O05343,10,Delivery was on time.
+F0373,O03310,10,The sample matched the order.
+F0374,O04726,9,Our contact explained the options.
+F0375,O01084,9,The sample matched the order.
+F0376,O00959,8,The samples helped us win the specification.
+F0377,O04222,8,Our contact explained the options.
+F0378,O01551,9,The sample matched the order.
+F0379,O00735,9,Excellent glass finish.
+F0380,O02200,6,Our delivery arrived after the installation date.
+F0381,O02339,10,Excellent glass finish.
+F0382,O00781,10,The sample matched the order.
+F0383,O06942,1,The invoice included an unexpected fee.
+F0384,O05005,9,Clear invoice and easy reconciliation.
+F0385,O05971,6,Support took too long to reply.
+F0386,O01961,4,The sample was the wrong shade.
+F0387,O03378,8,Support found a solution.
+F0388,O05241,10,Support found a solution.
+F0389,O03241,1,The truck missed our time slot.
+F0390,O01154,3,The panels had scratches.
+F0391,O04886,9,The panels look great.
+F0392,O00623,9,Excellent glass finish.
+F0393,O06417,10,Our contact explained the options.
+F0394,O01537,8,The sample matched the order.
+F0395,O06452,9,The sample matched the order.
+F0396,O04297,7,Our contact explained the options.
+F0397,O06354,9,The panels look great.
+F0398,O05744,9,Excellent glass finish.
+F0399,O00121,8,Support found a solution.
+F0400,O02876,8,We could track our shipment.
+F0401,O02658,3,We expected more.
+F0402,O02373,5,The panels had scratches.
+F0403,O05965,9,We could track our shipment.
+F0404,O02988,10,We could track our shipment.
+F0405,O00629,10,The billing team resolved our query.
+F0406,O02362,7,The samples helped us win the specification.
+F0407,O01182,10,Excellent glass finish.
+F0408,O03252,10,The panels look great.
+F0409,O05381,4,The sample was the wrong shade.
+F0410,O01435,7,The panels look great.
+F0411,O00755,9,Our contact explained the options.
+F0412,O06721,10,Excellent glass finish.
+F0413,O06367,9,We could track our shipment.
+F0414,O01405,10,The panels look great.
+F0415,O02393,9,Thank you.
+F0416,O01291,9,Clear invoice and easy reconciliation.
+F0417,O01860,10,The sample matched the order.
+F0418,O01103,8,Delivery was on time.
+F0419,O04068,8,Excellent glass finish.
+F0420,O06950,9,Delivery was on time.
+F0421,O04289,4,Our delivery arrived after the installation date.
+F0422,O03492,10,Clear invoice and easy reconciliation.
+F0423,O04650,8,Delivery was on time.
+F0424,O04830,10,Support found a solution.
+F0425,O05780,9,Thank you.
+F0426,O01363,10,The sample matched the order.
+F0427,O06569,9,Our contact explained the options.
+F0428,O06403,10,The samples helped us win the specification.
+F0429,O02397,2,The sample was the wrong shade.
+F0430,O00090,7,Our contact explained the options.
+F0431,O03767,9,Excellent glass finish.
+F0432,O05745,9,Support found a solution.
+F0433,O06224,9,Our contact explained the options.
+F0434,O07087,9,The billing team resolved our query.
+F0435,O06034,10,The samples helped us win the specification.
+F0436,O00510,9,The panels look great.
+F0437,O03780,10,Clear invoice and easy reconciliation.
+F0438,O06921,6,We are still waiting for a sample.
+F0439,O03024,9,Support found a solution.
+F0440,O03028,9,The billing team resolved our query.
+F0441,O07049,9,The sample matched the order.
+F0442,O05355,9,We could track our shipment.
+F0443,O03650,9,We could track our shipment.
+F0444,O02570,9,The sample matched the order.
+F0445,O02433,9,Support found a solution.
+F0446,O00189,7,We could track our shipment.
+F0447,O02475,9,The sample matched the order.
+F0448,O02176,7,The samples helped us win the specification.
+F0449,O06039,9,The sample matched the order.
+F0450,O05071,10,The panels look great.
+F0451,O05454,5,The panels had scratches.
+F0452,O00374,10,The sample matched the order.
+F0453,O00881,9,Thank you.
+F0454,O04912,7,The samples helped us win the specification.
+F0455,O06177,9,The panels look great.
+F0456,O03248,9,Delivery was on time.
+F0457,O00139,8,Support found a solution.
+F0458,O04276,1,We were billed twice.
+F0459,O03729,10,The billing team resolved our query.
+F0460,O06758,5,Our delivery arrived after the installation date.
+F0461,O07120,10,The panels look great.
+F0462,O05462,10,Excellent glass finish.
+F0463,O06361,6,We are still waiting for a sample.
+F0464,O00221,8,Excellent glass finish.
+F0465,O03171,4,Our delivery arrived after the installation date.
+F0466,O06382,5,The shipment was delayed again.
+F0467,O02328,9,Excellent glass finish.
+F0468,O02824,1,The panels had scratches.
+F0469,O05536,9,The samples helped us win the specification.
+F0470,O02060,5,We expected more.
+F0471,O06978,9,Clear invoice and easy reconciliation.
+F0472,O06732,8,Delivery was on time.
+F0473,O00125,7,Excellent glass finish.
+F0474,O04927,2,The invoice included an unexpected fee.
+F0475,O00393,2,The panels had scratches.
+F0476,O05353,10,Excellent glass finish.
+F0477,O04616,9,The truck arrived as promised.
+F0478,O05626,5,Support took too long to reply.
+F0479,O00109,5,We found defects on the glass.
+F0480,O00051,7,Delivery was on time.
+F0481,O01471,9,The truck arrived as promised.
+F0482,O03075,9,Thank you.
+F0483,O04235,9,We could track our shipment.
+F0484,O03879,9,The billing team resolved our query.
+F0485,O01965,6,The invoice included an unexpected fee.
+F0486,O01511,1,We found defects on the glass.
+F0487,O02171,10,The samples helped us win the specification.
+F0488,O01332,7,Clear invoice and easy reconciliation.
+F0489,O06970,1,The truck missed our time slot.
+F0490,O04944,6,The shipment was delayed again.
+F0491,O00980,8,Excellent glass finish.
+F0492,O07096,10,The panels look great.
+F0493,O05726,4,Our contact never returned the call.
+F0494,O01798,5,The panels had scratches.
+F0495,O07066,10,Excellent glass finish.
+F0496,O04284,9,Excellent glass finish.
+F0497,O02364,7,The panels look great.
+F0498,O04191,7,We could track our shipment.
+F0499,O01009,9,Clear invoice and easy reconciliation.
+F0500,O03445,10,Excellent glass finish.
+F0501,O07148,2,We are still waiting for a sample.
+F0502,O00614,9,Clear invoice and easy reconciliation.
+F0503,O04014,10,Support found a solution.
+F0504,O00098,1,The shipment was delayed again.
+F0505,O06125,9,Support found a solution.
+F0506,O00754,10,The truck arrived as promised.
+F0507,O03982,8,Excellent glass finish.
+F0508,O02061,2,The truck missed our time slot.
+F0509,O05770,9,The billing team resolved our query.
+F0510,O03976,8,The samples helped us win the specification.
+F0511,O03613,9,The sample matched the order.
+F0512,O04965,10,The truck arrived as promised.
+F0513,O04643,8,Clear invoice and easy reconciliation.
+F0514,O02719,7,Thank you.
+F0515,O04252,5,Our delivery arrived after the installation date.
+F0516,O05666,10,We could track our shipment.
+F0517,O04521,10,We could track our shipment.
+F0518,O02238,5,The truck missed our time slot.
+F0519,O02156,10,Our contact explained the options.
+F0520,O02062,1,The truck missed our time slot.
+F0521,O01999,7,The truck arrived as promised.
+F0522,O03678,9,Our contact explained the options.
+F0523,O04359,9,Clear invoice and easy reconciliation.
+F0524,O01944,9,The sample matched the order.
+F0525,O00346,10,The samples helped us win the specification.
+F0526,O03112,8,The billing team resolved our query.
+F0527,O00299,9,Thank you.
+F0528,O03121,9,The panels look great.
+F0529,O01769,7,The samples helped us win the specification.
+F0530,O01393,10,Support found a solution.
+F0531,O02082,10,Our contact explained the options.
+F0532,O01531,10,Delivery was on time.
+F0533,O02799,4,Our contact never returned the call.
+F0534,O00345,2,Our delivery arrived after the installation date.
+F0535,O01951,10,Delivery was on time.
+F0536,O01241,8,The panels look great.
+F0537,O00767,4,The sample was the wrong shade.
+F0538,O06543,3,The shipment was delayed again.
+F0539,O06702,9,The truck arrived as promised.
+F0540,O04089,5,We found defects on the glass.
+F0541,O02246,9,Excellent glass finish.
+F0542,O03715,3,We found defects on the glass.
+F0543,O05260,10,Excellent glass finish.
+F0544,O06686,9,The panels look great.
+F0545,O04323,5,We are still waiting for a sample.
+F0546,O05270,10,Excellent glass finish.
+F0547,O05324,9,Clear invoice and easy reconciliation.
+F0548,O03212,7,Our contact explained the options.
+F0549,O05959,10,The sample matched the order.
+F0550,O03606,8,We could track our shipment.
+F0551,O04216,9,The sample matched the order.
+F0552,O02639,9,Support found a solution.
+F0553,O06707,10,The samples helped us win the specification.
+F0554,O06974,8,The truck arrived as promised.
+F0555,O03798,7,Excellent glass finish.
+F0556,O06274,9,The sample matched the order.
+F0557,O02303,9,Delivery was on time.
+F0558,O03076,7,The samples helped us win the specification.
+F0559,O06687,10,Thank you.
+F0560,O05964,7,The panels look great.
+F0561,O07119,9,The billing team resolved our query.
+F0562,O04736,9,The samples helped us win the specification.
+F0563,O04613,10,Excellent glass finish.
+F0564,O01625,10,Excellent glass finish.
+F0565,O01577,6,The panels had scratches.
+F0566,O04186,5,We found defects on the glass.
+F0567,O00993,5,The sample was the wrong shade.
+F0568,O04145,7,Our contact explained the options.
+F0569,O05836,10,Excellent glass finish.
+F0570,O01243,8,Excellent glass finish.
+F0571,O00084,10,The panels look great.
+F0572,O04767,9,Support found a solution.
+F0573,O06326,3,The panels had scratches.
+F0574,O01956,9,Excellent glass finish.
+F0575,O06741,8,The billing team resolved our query.
+F0576,O02131,10,The panels look great.
+F0577,O02675,10,The sample matched the order.
+F0578,O03595,6,The shipment was delayed again.
+F0579,O04495,10,Support found a solution.
+F0580,O00188,9,The panels look great.
+F0581,O03400,8,Excellent glass finish.
+F0582,O00156,10,Thank you.
+F0583,O01567,9,The samples helped us win the specification.
+F0584,O03358,7,The samples helped us win the specification.
+F0585,O00658,9,Support found a solution.
+F0586,O01121,10,Support found a solution.
+F0587,O05412,9,Support found a solution.
+F0588,O07017,7,Delivery was on time.
+F0589,O05588,7,Delivery was on time.
+F0590,O05916,9,The sample matched the order.
+F0591,O07036,7,Our contact explained the options.
+F0592,O00200,6,The sample was the wrong shade.
+F0593,O01988,10,Excellent glass finish.
+F0594,O06053,10,Our contact explained the options.
+F0595,O06613,7,Our contact explained the options.
+F0596,O01568,6,We found defects on the glass.
+F0597,O06143,4,The shipment was delayed again.
+F0598,O03812,7,The sample matched the order.
+F0599,O06225,9,The truck arrived as promised.
+F0600,O05609,10,We could track our shipment.
+F0601,O02522,10,Excellent glass finish.
+F0602,O03520,7,The samples helped us win the specification.
+F0603,O07103,8,The samples helped us win the specification.
+F0604,O06544,9,The billing team resolved our query.
+F0605,O06995,7,Our contact explained the options.
+F0606,O00910,9,Support found a solution.
+F0607,O04405,7,The billing team resolved our query.
+F0608,O06031,8,Delivery was on time.
+F0609,O00368,9,The panels look great.
+F0610,O05263,8,The panels look great.
+F0611,O03938,4,We are still waiting for a sample.
+F0612,O06871,7,The billing team resolved our query.
+F0613,O06376,9,Clear invoice and easy reconciliation.
+F0614,O00365,7,The samples helped us win the specification.
+F0615,O03587,7,Our contact explained the options.
+F0616,O06804,2,Our delivery arrived after the installation date.
+F0617,O04108,9,The samples helped us win the specification.
+F0618,O04142,10,Excellent glass finish.
+F0619,O01122,8,Clear invoice and easy reconciliation.
+F0620,O06570,10,We could track our shipment.
+F0621,O04619,10,The truck arrived as promised.
+F0622,O03048,9,The samples helped us win the specification.
+F0623,O05622,8,The truck arrived as promised.
+F0624,O04492,10,Support found a solution.
+F0625,O05495,10,The sample matched the order.
+F0626,O06428,10,Excellent glass finish.
+F0627,O01886,7,Excellent glass finish.
+F0628,O05953,9,We could track our shipment.
+F0629,O02499,9,The panels look great.
+F0630,O04388,7,The truck arrived as promised.
+F0631,O05914,10,The sample matched the order.
+F0632,O02929,8,Delivery was on time.
+F0633,O06795,9,The billing team resolved our query.
+F0634,O03167,6,The shipment was delayed again.
+F0635,O03962,2,Our delivery arrived after the installation date.
+F0636,O02856,10,Our contact explained the options.
+F0637,O02260,8,The truck arrived as promised.
+F0638,O01235,1,Our contact never returned the call.
+F0639,O02195,9,The truck arrived as promised.
+F0640,O00548,4,The truck missed our time slot.
+F0641,O01635,7,The sample matched the order.
+F0642,O03950,9,The panels look great.
+F0643,O03146,9,Our contact explained the options.
+F0644,O05917,9,We could track our shipment.
+F0645,O01187,10,We could track our shipment.
+F0646,O03155,6,Support took too long to reply.
+F0647,O02380,5,The shipment was delayed again.
+F0648,O05089,4,We are still waiting for a sample.
+F0649,O04498,9,Clear invoice and easy reconciliation.
+F0650,O02903,9,The sample matched the order.
+F0651,O00485,10,The panels look great.
+F0652,O00147,9,The truck arrived as promised.
+F0653,O04535,9,The panels look great.
+F0654,O00958,8,The panels look great.
+F0655,O00349,7,The billing team resolved our query.
+F0656,O06050,7,The samples helped us win the specification.
+F0657,O00362,7,The sample matched the order.
+F0658,O04788,10,The samples helped us win the specification.
+F0659,O04555,3,Our delivery arrived after the installation date.
+F0660,O00891,6,We found defects on the glass.
+F0661,O02128,8,Support found a solution.
+F0662,O01424,10,We could track our shipment.
+F0663,O02255,9,Excellent glass finish.
+F0664,O05362,6,We are still waiting for a sample.
+F0665,O00947,9,The billing team resolved our query.
+F0666,O02738,9,Thank you.
+F0667,O06919,7,The billing team resolved our query.
+F0668,O05339,10,Delivery was on time.
+F0669,O01099,8,The billing team resolved our query.
+F0670,O00312,9,The panels look great.
+F0671,O06068,3,We were billed twice.
+F0672,O03353,7,Our contact explained the options.
+F0673,O05246,7,Delivery was on time.
+F0674,O00851,2,Our contact never returned the call.
+F0675,O03021,7,The samples helped us win the specification.
+F0676,O00782,9,The samples helped us win the specification.
+F0677,O02056,10,Excellent glass finish.
+F0678,O07060,10,Delivery was on time.
+F0679,O00539,9,Excellent glass finish.
+F0680,O04947,9,The samples helped us win the specification.
+F0681,O03708,5,Our contact never returned the call.
+F0682,O00554,8,The billing team resolved our query.
+F0683,O02706,9,The samples helped us win the specification.
+F0684,O03967,10,Support found a solution.
+F0685,O01708,10,We could track our shipment.
+F0686,O00030,7,The panels look great.
+F0687,O03714,10,Support found a solution.
+F0688,O02234,9,Excellent glass finish.
+F0689,O04603,3,Our delivery arrived after the installation date.
+F0690,O04526,7,The samples helped us win the specification.
+F0691,O05961,10,Clear invoice and easy reconciliation.
+F0692,O04269,7,The samples helped us win the specification.
+F0693,O00323,8,The sample matched the order.
+F0694,O04866,9,Excellent glass finish.
+F0695,O00466,8,The panels look great.
+F0696,O00634,9,The truck arrived as promised.
+F0697,O04676,8,Thank you.
+F0698,O06348,1,The shipment was delayed again.
+F0699,O04301,6,Our delivery arrived after the installation date.
+F0700,O04358,9,Excellent glass finish.
+F0701,O05904,10,Support found a solution.
+F0702,O01175,9,We could track our shipment.
+F0703,O02584,9,The billing team resolved our query.
+F0704,O07115,9,The truck arrived as promised.
+F0705,O06085,9,The sample matched the order.
+F0706,O00195,6,The invoice included an unexpected fee.
+F0707,O00927,9,The samples helped us win the specification.
+F0708,O06725,9,The samples helped us win the specification.
+F0709,O06841,8,The panels look great.
+F0710,O03003,9,Delivery was on time.
+F0711,O06138,8,Excellent glass finish.
+F0712,O06900,10,Support found a solution.
+F0713,O03660,9,The samples helped us win the specification.
+F0714,O06075,9,The truck arrived as promised.
+F0715,O01552,10,Support found a solution.
+F0716,O07141,9,The panels look great.
+F0717,O02332,10,The panels look great.
+F0718,O04104,6,The sample was the wrong shade.
+F0719,O06013,9,Excellent glass finish.
+F0720,O05955,4,The shipment was delayed again.
+F0721,O05004,7,We could track our shipment.
+F0722,O06124,7,The panels look great.
+F0723,O00224,7,The sample matched the order.
+F0724,O02213,8,The truck arrived as promised.
+F0725,O02872,10,The samples helped us win the specification.
+F0726,O05238,8,Excellent glass finish.
+F0727,O06036,10,The panels look great.
+F0728,O02316,9,The panels look great.
+F0729,O05419,9,Excellent glass finish.
+F0730,O00601,10,Our contact explained the options.
+F0731,O04841,2,Our delivery arrived after the installation date.
+F0732,O03233,10,The sample matched the order.
+F0733,O05217,7,Clear invoice and easy reconciliation.
+F0734,O06082,9,Thank you.
+F0735,O04734,7,The panels look great.
+F0736,O02403,8,The panels look great.
+F0737,O04385,5,Our delivery arrived after the installation date.
+F0738,O04350,9,Support found a solution.
+F0739,O04169,10,Excellent glass finish.
+F0740,O05876,8,Our contact explained the options.
+F0741,O05707,7,The samples helped us win the specification.
+F0742,O07043,7,The panels look great.
+F0743,O00461,8,Excellent glass finish.
+F0744,O06407,1,Our delivery arrived after the installation date.
+F0745,O03287,10,Support found a solution.
+F0746,O06467,8,Delivery was on time.
+F0747,O04774,9,Excellent glass finish.
+F0748,O06682,9,We could track our shipment.
+F0749,O03298,7,Clear invoice and easy reconciliation.
+F0750,O01184,10,We could track our shipment.
+F0751,O00702,6,The sample was the wrong shade.
+F0752,O00320,3,We are still waiting for a sample.
+F0753,O03288,10,We could track our shipment.
+F0754,O01571,7,The sample matched the order.
+F0755,O04476,9,Our contact explained the options.
+F0756,O00960,10,The sample matched the order.
+F0757,O04659,2,The invoice included an unexpected fee.
+F0758,O05102,10,Our contact explained the options.
+F0759,O02012,9,Delivery was on time.
+F0760,O04231,3,The truck missed our time slot.
+F0761,O03352,10,The samples helped us win the specification.
+F0762,O00731,9,Excellent glass finish.
+F0763,O04804,3,Support took too long to reply.
+F0764,O07152,1,Our delivery arrived after the installation date.
+F0765,O06074,5,We are still waiting for a sample.
+F0766,O05878,10,We could track our shipment.
+F0767,O03362,10,Support found a solution.
+F0768,O03853,7,Our contact explained the options.
+F0769,O06777,9,The sample matched the order.
+F0770,O01787,10,Support found a solution.
+F0771,O01624,10,The billing team resolved our query.
+F0772,O00143,10,The billing team resolved our query.
+F0773,O05929,10,Support found a solution.
+F0774,O03581,3,Our contact never returned the call.
+F0775,O00391,2,The shipment was delayed again.
+F0776,O06692,5,The truck missed our time slot.
+F0777,O05909,7,Excellent glass finish.
+F0778,O06615,10,The samples helped us win the specification.
+F0779,O01063,8,The samples helped us win the specification.
+F0780,O05352,10,The panels look great.
+F0781,O02941,1,The panels had scratches.
+F0782,O03583,7,We could track our shipment.
+F0783,O04187,9,Excellent glass finish.
+F0784,O01838,8,Excellent glass finish.
+F0785,O01292,8,Support found a solution.
+F0786,O05046,7,Our contact explained the options.
+F0787,O04670,7,The truck arrived as promised.
+F0788,O02145,7,The billing team resolved our query.
+F0789,O06890,9,Our contact explained the options.
+F0790,O00232,9,The samples helped us win the specification.
+F0791,O02190,9,Excellent glass finish.
+F0792,O04968,7,The samples helped us win the specification.
+F0793,O04756,7,Delivery was on time.
+F0794,O00848,9,Delivery was on time.
+F0795,O04347,8,Clear invoice and easy reconciliation.
+F0796,O02351,9,We could track our shipment.
+F0797,O01945,10,The panels look great.
+F0798,O02869,10,Support found a solution.
+F0799,O01305,5,The invoice included an unexpected fee.
+F0800,O03737,10,Support found a solution.
+F0801,O00935,1,The truck missed our time slot.
+F0802,O06938,5,The panels had scratches.
+F0803,O02843,5,We were billed twice.
+F0804,O03038,10,We could track our shipment.
+F0805,O06964,9,We could track our shipment.
+F0806,O04887,9,Excellent glass finish.
+F0807,O03113,9,Our contact explained the options.
+F0808,O04071,9,The truck arrived as promised.
+F0809,O03440,5,The invoice included an unexpected fee.
+F0810,O03363,10,The sample matched the order.
+F0811,O01310,8,Thank you.
+F0812,O06072,10,The samples helped us win the specification.
+F0813,O06496,10,Support found a solution.
+F0814,O02299,9,The sample matched the order.
+F0815,O01721,10,Support found a solution.
+F0816,O04152,7,The truck arrived as promised.
+F0817,O05560,10,Clear invoice and easy reconciliation.
+F0818,O03842,10,Clear invoice and easy reconciliation.
+F0819,O00000,9,Our contact explained the options.
+F0820,O02501,8,Delivery was on time.
+F0821,O01107,7,Delivery was on time.
+F0822,O04850,8,Clear invoice and easy reconciliation.
+F0823,O05243,10,The samples helped us win the specification.
+F0824,O03699,7,Excellent glass finish.
+F0825,O06012,9,Delivery was on time.
+F0826,O05534,8,Support found a solution.
+F0827,O03101,9,Delivery was on time.
+F0828,O05189,9,The samples helped us win the specification.
+F0829,O01871,8,The billing team resolved our query.
+F0830,O03392,7,Thank you.
+F0831,O01963,9,The samples helped us win the specification.
+F0832,O03037,2,The panels had scratches.
+F0833,O06729,9,Clear invoice and easy reconciliation.
+F0834,O05767,9,Excellent glass finish.
+F0835,O00398,7,The samples helped us win the specification.
+F0836,O06223,8,Clear invoice and easy reconciliation.
+F0837,O06830,6,We found defects on the glass.
+F0838,O01462,10,The samples helped us win the specification.
+F0839,O05333,2,The panels had scratches.
+F0840,O01782,5,The sample was the wrong shade.
+F0841,O07106,9,The billing team resolved our query.
+F0842,O01983,10,The sample matched the order.
+F0843,O01837,9,Clear invoice and easy reconciliation.
+F0844,O01028,2,We are still waiting for a sample.
+F0845,O02154,2,We found defects on the glass.
+F0846,O00007,8,Clear invoice and easy reconciliation.
+F0847,O06495,10,We could track our shipment.
+F0848,O03680,10,The panels look great.
+F0849,O00931,10,The billing team resolved our query.
+F0850,O00197,2,The sample was the wrong shade.
+F0851,O02989,10,Excellent glass finish.
+F0852,O06664,10,Support found a solution.
+F0853,O04425,10,Excellent glass finish.
+F0854,O00356,10,Clear invoice and easy reconciliation.
+F0855,O06338,7,Clear invoice and easy reconciliation.
+F0856,O05159,9,The samples helped us win the specification.
+F0857,O00058,4,The sample was the wrong shade.
+F0858,O06009,3,The panels had scratches.
+F0859,O00009,9,Our contact explained the options.
+F0860,O05899,7,Support found a solution.
+F0861,O01700,9,Support found a solution.
+F0862,O03254,9,The panels look great.
+F0863,O04571,6,The truck missed our time slot.
+F0864,O04036,9,Our contact explained the options.
+F0865,O02560,6,The shipment was delayed again.
+F0866,O04922,2,We found defects on the glass.
+F0867,O04365,10,Thank you.
+F0868,O02314,9,The panels look great.
+F0869,O05338,9,The samples helped us win the specification.
+F0870,O03195,10,We could track our shipment.
+F0871,O06703,9,We could track our shipment.
+F0872,O03174,10,The panels look great.
+F0873,O04792,7,Delivery was on time.
+F0874,O00733,4,Our contact never returned the call.
+F0875,O01465,3,The truck missed our time slot.
+F0876,O07182,7,Thank you.
+F0877,O02404,10,Our contact explained the options.
+F0878,O03199,9,Delivery was on time.
+F0879,O01801,3,The truck missed our time slot.
+F0880,O07071,10,Support found a solution.
+F0881,O02737,9,Excellent glass finish.
+F0882,O05711,1,We found defects on the glass.
+F0883,O00950,9,Delivery was on time.
+F0884,O00974,5,The sample was the wrong shade.
+F0885,O05092,7,The billing team resolved our query.
+F0886,O03399,9,Support found a solution.
+F0887,O02460,10,Clear invoice and easy reconciliation.
+F0888,O05741,7,Excellent glass finish.
+F0889,O03806,9,Our contact explained the options.
+F0890,O02847,7,Support found a solution.
+F0891,O05871,5,Our delivery arrived after the installation date.
+F0892,O04784,4,The truck missed our time slot.
+F0893,O00991,10,Our contact explained the options.
+F0894,O01219,8,The sample matched the order.
+F0895,O03586,10,Excellent glass finish.
+F0896,O01416,10,The truck arrived as promised.
+F0897,O05614,4,The truck missed our time slot.
+F0898,O05220,9,Thank you.
+F0899,O01029,9,Our contact explained the options.
+F0900,O01684,3,Our contact never returned the call.
+F0901,O02838,7,We could track our shipment.
+F0902,O00533,9,Our contact explained the options.
+F0903,O02185,10,The truck arrived as promised.
+F0904,O02237,9,Our contact explained the options.
+F0905,O02219,9,The samples helped us win the specification.
+F0906,O02384,8,The truck arrived as promised.
+F0907,O02801,10,Excellent glass finish.
+F0908,O02087,6,We are still waiting for a sample.
+F0909,O04354,3,The truck missed our time slot.
+F0910,O02232,10,Excellent glass finish.
+F0911,O02842,10,Our contact explained the options.
+F0912,O05433,9,Our contact explained the options.
+F0913,O04234,10,Clear invoice and easy reconciliation.
+F0914,O03769,6,The shipment was delayed again.
+F0915,O05844,10,Clear invoice and easy reconciliation.
+F0916,O07076,7,Clear invoice and easy reconciliation.
+F0917,O02943,9,Excellent glass finish.
+F0918,O05538,5,The shipment was delayed again.
+F0919,O03829,10,Delivery was on time.
+F0920,O00729,10,The billing team resolved our query.
+F0921,O02886,3,The shipment was delayed again.
+F0922,O01104,7,Thank you.
+F0923,O05113,3,The shipment was delayed again.
+F0924,O01780,7,The sample matched the order.
+F0925,O05455,10,Excellent glass finish.
+F0926,O03527,10,The truck arrived as promised.
+F0927,O05544,10,Our contact explained the options.
+F0928,O03681,5,We are still waiting for a sample.
+F0929,O03376,10,The samples helped us win the specification.
+F0930,O00949,10,Support found a solution.
+F0931,O04050,10,Delivery was on time.
+F0932,O05864,4,The shipment was delayed again.
+F0933,O06813,7,The samples helped us win the specification.
+F0934,O00747,10,Our contact explained the options.
+F0935,O05998,4,We found defects on the glass.
+F0936,O00240,9,The billing team resolved our query.
+F0937,O03706,9,We could track our shipment.
+F0938,O01444,10,The truck arrived as promised.
+F0939,O06007,9,The billing team resolved our query.
+F0940,O06772,10,Delivery was on time.
+F0941,O04815,4,Support took too long to reply.
+F0942,O03785,8,Our contact explained the options.
+F0943,O05980,1,We found defects on the glass.
+F0944,O05715,6,Support took too long to reply.
+F0945,O06546,9,We could track our shipment.
+F0946,O02832,10,We could track our shipment.
+F0947,O02664,9,Clear invoice and easy reconciliation.
+F0948,O05380,9,Delivery was on time.
+F0949,O05654,2,Our contact never returned the call.
+F0950,O05605,7,The samples helped us win the specification.
+F0951,O05982,8,The panels look great.
+F0952,O06517,9,The sample matched the order.
+F0953,O05153,8,The billing team resolved our query.
+F0954,O06268,8,Excellent glass finish.
+F0955,O03092,10,Delivery was on time.
+F0956,O00788,9,Support found a solution.
+F0957,O02181,10,Support found a solution.
+F0958,O02421,8,We could track our shipment.
+F0959,O01948,2,The invoice included an unexpected fee.
+F0960,O00265,5,We were billed twice.
+F0961,O02216,9,The billing team resolved our query.
+F0962,O00766,8,Delivery was on time.
+F0963,O00078,8,The truck arrived as promised.
+F0964,O07145,10,Support found a solution.
+F0965,O00178,10,The truck arrived as promised.
+F0966,O01297,5,The sample was the wrong shade.
+F0967,O02035,10,Our contact explained the options.
+F0968,O00762,9,The sample matched the order.
+F0969,O05860,9,Excellent glass finish.
+F0970,O04059,8,Our contact explained the options.
+F0971,O05188,7,The billing team resolved our query.
+F0972,O05145,3,The invoice included an unexpected fee.
+F0973,O05305,9,Support found a solution.
+F0974,O03902,6,The truck missed our time slot.
+F0975,O01421,9,Support found a solution.
+F0976,O00870,10,Our contact explained the options.
+F0977,O05869,10,We could track our shipment.
+F0978,O00775,4,Support took too long to reply.
+F0979,O03127,1,Our delivery arrived after the installation date.
+F0980,O02955,4,The shipment was delayed again.
+F0981,O02611,10,Delivery was on time.
+F0982,O01249,10,The samples helped us win the specification.
+F0983,O01276,7,Excellent glass finish.
+F0984,O05210,9,Support found a solution.
+F0985,O06590,9,The truck arrived as promised.
+F0986,O04329,7,Clear invoice and easy reconciliation.
+F0987,O03203,7,Excellent glass finish.
+F0988,O00716,9,Clear invoice and easy reconciliation.
+F0989,O05041,10,Support found a solution.
+F0990,O05612,10,The sample matched the order.
+F0991,O01349,9,The truck arrived as promised.
+F0992,O03653,10,Delivery was on time.
+F0993,O01062,9,The samples helped us win the specification.
+F0994,O02631,9,We could track our shipment.
+F0995,O03223,8,Clear invoice and easy reconciliation.
+F0996,O05126,8,The samples helped us win the specification.
+F0997,O05240,10,Excellent glass finish.
+F0998,O01326,10,The sample matched the order.
+F0999,O06400,9,The sample matched the order.
+F1000,O03473,9,Delivery was on time.
+F1001,O04109,9,The samples helped us win the specification.
+F1002,O06534,10,The billing team resolved our query.
+F1003,O03206,9,The billing team resolved our query.
+F1004,O07175,3,Our delivery arrived after the installation date.
+F1005,O03328,7,Support found a solution.
+F1006,O01553,9,The samples helped us win the specification.
+F1007,O05905,9,Thank you.
+F1008,O03115,10,Excellent glass finish.
+F1009,O02471,2,The sample was the wrong shade.
+F1010,O03458,3,We are still waiting for a sample.
+F1011,O01744,5,The shipment was delayed again.
+F1012,O06375,2,We were billed twice.
+F1013,O01224,8,The panels look great.
+F1014,O02880,8,Delivery was on time.
+F1015,O06153,4,Support took too long to reply.
+F1016,O06000,9,Our contact explained the options.
+F1017,O02597,9,Delivery was on time.
+F1018,O04958,8,Excellent glass finish.
+F1019,O03893,8,The sample matched the order.
+F1020,O05345,10,Excellent glass finish.
+F1021,O05118,10,The truck arrived as promised.
+F1022,O06499,3,We were billed twice.
+F1023,O02074,9,Support found a solution.
+F1024,O06498,6,Support took too long to reply.
+F1025,O00977,9,The panels look great.
+F1026,O06412,4,We are still waiting for a sample.
+F1027,O04208,10,Excellent glass finish.
+F1028,O02816,9,The panels look great.
+F1029,O02294,4,We are still waiting for a sample.
+F1030,O00322,6,We found defects on the glass.
+F1031,O05069,10,The samples helped us win the specification.
+F1032,O05342,8,Delivery was on time.
+F1033,O00133,8,The samples helped us win the specification.
+F1034,O05372,7,The billing team resolved our query.
+F1035,O03411,3,The invoice included an unexpected fee.
+F1036,O04655,3,We are still waiting for a sample.
+F1037,O00549,9,The sample matched the order.
+F1038,O04005,8,Our contact explained the options.
+F1039,O05450,9,Delivery was on time.
+F1040,O03271,9,Our contact explained the options.
+F1041,O00405,10,Clear invoice and easy reconciliation.
+F1042,O06947,9,The samples helped us win the specification.
+F1043,O01786,7,We could track our shipment.
+F1044,O01509,10,Support found a solution.
+F1045,O00967,9,Excellent glass finish.
+F1046,O03517,9,Excellent glass finish.
+F1047,O00535,9,The panels look great.
+F1048,O02683,10,The sample matched the order.
+F1049,O00399,9,The sample matched the order.
+F1050,O06953,8,The samples helped us win the specification.
+F1051,O05923,8,Our contact explained the options.
+F1052,O04349,9,Delivery was on time.
+F1053,O01544,9,The sample matched the order.
+F1054,O01317,3,Support took too long to reply.
+F1055,O03346,8,Excellent glass finish.
+F1056,O04141,10,The samples helped us win the specification.
+F1057,O04250,9,Our contact explained the options.
+F1058,O05474,7,Our contact explained the options.
+F1059,O01461,10,The samples helped us win the specification.
+F1060,O04865,9,The billing team resolved our query.
+F1061,O05693,8,The billing team resolved our query.
+F1062,O03063,6,The truck missed our time slot.
+F1063,O06301,1,Support took too long to reply.
+F1064,O00802,7,The truck arrived as promised.
+F1065,O05194,10,Excellent glass finish.
+F1066,O07022,4,The shipment was delayed again.
+F1067,O00515,3,Our delivery arrived after the installation date.
+F1068,O06512,10,The samples helped us win the specification.
+F1069,O06794,7,Support found a solution.
+F1070,O04201,8,The samples helped us win the specification.
+F1071,O06096,10,The samples helped us win the specification.
+F1072,O01065,9,Excellent glass finish.
+F1073,O01015,1,Support took too long to reply.
+F1074,O00471,7,Delivery was on time.
+F1075,O02165,9,Delivery was on time.
+F1076,O02645,3,The sample was the wrong shade.
+F1077,O01135,9,The panels look great.
+F1078,O01542,6,We found defects on the glass.
+F1079,O00450,10,Our contact explained the options.
+F1080,O05593,10,The panels look great.
+F1081,O05911,7,The truck arrived as promised.
+F1082,O04870,10,The truck arrived as promised.
+F1083,O00827,7,The sample matched the order.
+F1084,O04041,1,The truck missed our time slot.
+F1085,O03665,7,The samples helped us win the specification.
+F1086,O03107,10,Delivery was on time.
+F1087,O05114,3,The panels had scratches.
+F1088,O03568,9,Support found a solution.
+F1089,O02666,9,Our contact explained the options.
+F1090,O00890,10,The samples helped us win the specification.
+F1091,O05072,10,We could track our shipment.
+F1092,O01006,10,Thank you.
+F1093,O07153,9,Support found a solution.
+F1094,O05967,9,Excellent glass finish.
+F1095,O02606,9,Delivery was on time.
+F1096,O04373,6,The shipment was delayed again.
+F1097,O02415,10,Clear invoice and easy reconciliation.
+F1098,O06881,9,Support found a solution.
+F1099,O02077,8,The billing team resolved our query.
+F1100,O05503,10,Our contact explained the options.
+F1101,O01693,7,The samples helped us win the specification.
+F1102,O04128,9,The billing team resolved our query.
+F1103,O02962,10,Our contact explained the options.
+F1104,O01091,10,Excellent glass finish.
+F1105,O05522,8,The sample matched the order.
+F1106,O00598,9,The samples helped us win the specification.
+F1107,O04966,10,The billing team resolved our query.
+F1108,O06158,10,The truck arrived as promised.
+F1109,O01445,2,Our contact never returned the call.
+F1110,O01899,8,The truck arrived as promised.
+F1111,O06458,1,The panels had scratches.
+F1112,O07127,7,The truck arrived as promised.
+F1113,O05888,1,The truck missed our time slot.
+F1114,O04303,10,The samples helped us win the specification.
+F1115,O00644,5,The truck missed our time slot.
+F1116,O02959,9,The sample matched the order.
+F1117,O00127,9,Support found a solution.
+F1118,O03605,10,Our contact explained the options.
+F1119,O05274,4,Our contact never returned the call.
+F1120,O00186,9,We could track our shipment.
+F1121,O04994,5,The truck missed our time slot.
+F1122,O04779,10,The billing team resolved our query.
+F1123,O03833,10,We could track our shipment.
+F1124,O01640,7,Excellent glass finish.
+F1125,O00668,9,Support found a solution.
+F1126,O04852,6,We were billed twice.
+F1127,O03761,9,The truck arrived as promised.
+F1128,O03888,10,Clear invoice and easy reconciliation.
+F1129,O00396,9,Delivery was on time.
+F1130,O06937,1,The sample was the wrong shade.
+F1131,O03002,8,The panels look great.
+F1132,O02996,6,The invoice included an unexpected fee.
+F1133,O03867,7,Support found a solution.
+F1134,O05537,9,The samples helped us win the specification.
+F1135,O00606,9,The truck arrived as promised.
+F1136,O04831,10,Our contact explained the options.
+F1137,O01139,2,The sample was the wrong shade.
+F1138,O02498,9,Delivery was on time.
+F1139,O02280,10,Delivery was on time.
+F1140,O03912,9,The sample matched the order.
+F1141,O02677,10,The sample matched the order.
+F1142,O00608,9,We could track our shipment.
+F1143,O04449,7,Our contact explained the options.
+F1144,O00914,10,The sample matched the order.
+F1145,O03152,9,Excellent glass finish.
+F1146,O06162,9,The panels look great.
+F1147,O00664,6,Our delivery arrived after the installation date.
+F1148,O02829,2,The invoice included an unexpected fee.
+F1149,O06790,3,The truck missed our time slot.
+F1150,O06383,3,We are still waiting for a sample.
+F1151,O03584,7,The truck arrived as promised.
+F1152,O03995,9,Clear invoice and easy reconciliation.
+F1153,O02970,8,The billing team resolved our query.
+F1154,O04982,9,The sample matched the order.
+F1155,O00293,8,The panels look great.
+F1156,O05285,3,We are still waiting for a sample.
+F1157,O03700,9,The panels look great.
+F1158,O05500,10,Support found a solution.
+F1159,O01589,9,We could track our shipment.
+F1160,O04737,4,The truck missed our time slot.
+F1161,O05083,7,The sample matched the order.
+F1162,O01109,7,Our contact explained the options.
+F1163,O06675,7,We could track our shipment.
+F1164,O03673,10,Delivery was on time.
+F1165,O01204,8,The truck arrived as promised.
+F1166,O03303,10,Our contact explained the options.
+F1167,O01846,10,Excellent glass finish.
+F1168,O02542,8,The sample matched the order.
+F1169,O04628,7,Thank you.
+F1170,O03556,8,Delivery was on time.
+F1171,O05775,7,The sample matched the order.
+F1172,O05156,10,Support found a solution.
+F1173,O05545,7,The panels look great.
+F1174,O01539,9,The samples helped us win the specification.
+F1175,O06998,10,The panels look great.
+F1176,O04447,8,Excellent glass finish.
+F1177,O07007,8,The billing team resolved our query.
+F1178,O03805,10,Excellent glass finish.
+F1179,O01132,8,The billing team resolved our query.
+F1180,O03139,10,We could track our shipment.
+F1181,O00603,10,The truck arrived as promised.
+F1182,O01686,10,Support found a solution.
+F1183,O02249,7,The billing team resolved our query.
+F1184,O06993,8,Thank you.
+F1185,O00632,9,Clear invoice and easy reconciliation.
+F1186,O02731,10,The panels look great.
+F1187,O04611,10,Support found a solution.
+F1188,O06182,9,The sample matched the order.
+F1189,O03446,8,The sample matched the order.
+F1190,O03645,7,Excellent glass finish.
+F1191,O02810,2,We were billed twice.
+F1192,O06516,4,The panels had scratches.
+F1193,O01402,7,The sample matched the order.
+F1194,O00002,8,Our contact explained the options.
+F1195,O06824,9,The panels look great.
+F1196,O06728,10,Delivery was on time.
+F1197,O01296,9,The sample matched the order.
+F1198,O06122,8,We could track our shipment.
+F1199,O04313,9,Support found a solution.
+F1200,O06213,10,Excellent glass finish.
+F1201,O00602,4,We found defects on the glass.
+F1202,O06413,8,We could track our shipment.
+F1203,O02757,9,We could track our shipment.
+F1204,O00730,10,The truck arrived as promised.
+F1205,O04209,9,The samples helped us win the specification.
+F1206,O00626,7,The sample matched the order.
+F1207,O02488,7,Excellent glass finish.
+F1208,O03370,4,The invoice included an unexpected fee.
+F1209,O03964,10,Our contact explained the options.
+F1210,O00720,9,The panels look great.
+F1211,O06097,10,The samples helped us win the specification.
+F1212,O02868,10,The samples helped us win the specification.
+F1213,O00144,3,We are still waiting for a sample.
+F1214,O02207,4,The panels had scratches.
+F1215,O00473,9,The sample matched the order.
+F1216,O03184,7,We could track our shipment.
+F1217,O00328,10,Delivery was on time.
+F1218,O03773,10,Delivery was on time.
+F1219,O05504,8,Our contact explained the options.
+F1220,O01784,9,The samples helped us win the specification.
+F1221,O02946,10,Clear invoice and easy reconciliation.
+F1222,O03422,9,Delivery was on time.
+F1223,O04060,2,The shipment was delayed again.
+F1224,O04551,5,The panels had scratches.
+F1225,O02751,9,The truck arrived as promised.
+F1226,O02512,8,Excellent glass finish.
+F1227,O04136,4,The truck missed our time slot.
+F1228,O01134,7,The sample matched the order.
+F1229,O05284,10,Our contact explained the options.
+F1230,O00643,9,The samples helped us win the specification.
+F1231,O06946,1,Our contact never returned the call.
+F1232,O05425,8,The truck arrived as promised.
+F1233,O05318,3,We are still waiting for a sample.
+F1234,O03354,8,We could track our shipment.
+F1235,O01959,10,The truck arrived as promised.
+F1236,O01674,10,We could track our shipment.
+F1237,O02000,1,The shipment was delayed again.
+F1238,O01580,9,Excellent glass finish.
+F1239,O02904,2,The panels had scratches.
+F1240,O04061,9,Delivery was on time.
+F1241,O05834,7,The sample matched the order.
+F1242,O01968,9,Our contact explained the options.
+F1243,O05847,10,Support found a solution.
+F1244,O02111,10,Our contact explained the options.
+F1245,O05676,10,Delivery was on time.
+F1246,O02600,6,We found defects on the glass.
+F1247,O01878,10,The sample matched the order.
+F1248,O04679,9,Our contact explained the options.
+F1249,O02416,8,The truck arrived as promised.
+F1250,O00521,8,The sample matched the order.
+F1251,O06374,9,The panels look great.
+F1252,O00636,9,The truck arrived as promised.
+F1253,O01529,8,Clear invoice and easy reconciliation.
+F1254,O04573,10,The billing team resolved our query.
+F1255,O01907,9,The panels look great.
+F1256,O06150,9,Thank you.
+F1257,O02472,9,Support found a solution.
+F1258,O03266,10,Our contact explained the options.
+F1259,O05628,9,The billing team resolved our query.
+F1260,O00501,9,The billing team resolved our query.
+F1261,O04181,7,The panels look great.
+F1262,O00350,9,Excellent glass finish.
+F1263,O03268,9,Thank you.
+F1264,O05739,8,The sample matched the order.
+F1265,O06648,10,The panels look great.
+F1266,O00490,10,Delivery was on time.
+F1267,O02346,9,The truck arrived as promised.
+F1268,O00331,10,Delivery was on time.
+F1269,O02506,10,The sample matched the order.
+F1270,O06229,9,The samples helped us win the specification.
+F1271,O04883,9,The samples helped us win the specification.
+F1272,O02311,3,We expected more.
+F1273,O05074,7,The samples helped us win the specification.
+F1274,O05615,1,The truck missed our time slot.
+F1275,O01262,10,The billing team resolved our query.
+F1276,O05476,10,Our contact explained the options.
+F1277,O01540,7,The truck arrived as promised.
+F1278,O05575,2,We are still waiting for a sample.
+F1279,O04133,5,We expected more.
+F1280,O06131,3,The truck missed our time slot.
+F1281,O00745,6,The shipment was delayed again.
+F1282,O04295,3,The truck missed our time slot.
+F1283,O02149,6,The panels had scratches.
+F1284,O06961,10,The panels look great.
+F1285,O02068,7,Support found a solution.
+F1286,O04630,9,Excellent glass finish.
+F1287,O03596,10,The truck arrived as promised.
+F1288,O04644,8,We could track our shipment.
+F1289,O00777,9,Support found a solution.
+F1290,O02139,7,Delivery was on time.
+F1291,O04929,10,Our contact explained the options.
+F1292,O03367,10,Excellent glass finish.
+F1293,O00645,7,The billing team resolved our query.
+F1294,O01657,8,The truck arrived as promised.
+F1295,O03068,5,Our delivery arrived after the installation date.
+F1296,O04423,10,Our contact explained the options.
+F1297,O05142,10,The billing team resolved our query.
+F1298,O03529,8,Excellent glass finish.
+F1299,O03194,10,Support found a solution.
+F1300,O05617,6,We expected more.
+F1301,O02032,10,Thank you.
+F1302,O03648,9,Support found a solution.
+F1303,O00948,6,We found defects on the glass.
+F1304,O01916,8,We could track our shipment.
+F1305,O04360,9,The sample matched the order.
+F1306,O00422,9,Excellent glass finish.
+F1307,O06670,8,Excellent glass finish.
+F1308,O03177,9,The panels look great.
+F1309,O06296,9,Excellent glass finish.
+F1310,O06128,10,We could track our shipment.
+F1311,O04173,9,Support found a solution.
+F1312,O04150,10,The billing team resolved our query.
+F1313,O03014,9,Clear invoice and easy reconciliation.
+F1314,O07011,10,The truck arrived as promised.
+F1315,O02357,10,The truck arrived as promised.
+F1316,O01419,9,The sample matched the order.
+F1317,O03326,7,The billing team resolved our query.
+F1318,O00857,3,The shipment was delayed again.
+F1319,O00274,8,The billing team resolved our query.
+F1320,O00105,10,The panels look great.
+F1321,O06345,6,The panels had scratches.
+F1322,O01969,9,Support found a solution.
+F1323,O02535,10,The panels look great.
+F1324,O04102,10,The panels look great.
+F1325,O05079,9,The billing team resolved our query.
+F1326,O04270,7,The samples helped us win the specification.
+F1327,O03080,9,The panels look great.
+F1328,O05894,9,The billing team resolved our query.
+F1329,O02552,10,The panels look great.
+F1330,O01651,8,Delivery was on time.
+F1331,O05127,3,Support took too long to reply.
+F1332,O00780,7,The panels look great.
+F1333,O04470,8,The sample matched the order.
+F1334,O06136,4,Our delivery arrived after the installation date.
+F1335,O05571,9,The panels look great.
+F1336,O05969,7,The panels look great.
+F1337,O06520,10,Excellent glass finish.
+F1338,O00589,9,The samples helped us win the specification.
+F1339,O00357,7,Support found a solution.
+F1340,O03330,7,The panels look great.
+F1341,O00661,9,The truck arrived as promised.
+F1342,O01140,9,Support found a solution.
+F1343,O04203,7,The panels look great.
+F1344,O06667,9,The truck arrived as promised.
+F1345,O05687,3,The truck missed our time slot.
+F1346,O06209,7,The sample matched the order.
+F1347,O04532,9,Excellent glass finish.
+F1348,O05613,9,The panels look great.
+F1349,O06473,10,Our contact explained the options.
+F1350,O04771,10,The samples helped us win the specification.
+F1351,O04915,8,The sample matched the order.
+F1352,O05116,10,The billing team resolved our query.
+F1353,O04980,8,Excellent glass finish.
+F1354,O06820,8,The samples helped us win the specification.
+F1355,O04117,7,The sample matched the order.
+F1356,O04051,9,The billing team resolved our query.
+F1357,O06342,9,The sample matched the order.
+F1358,O00821,6,We found defects on the glass.
+F1359,O00003,10,The panels look great.
+F1360,O01829,9,The panels look great.
+F1361,O03574,10,We could track our shipment.
+F1362,O04772,9,The panels look great.
+F1363,O00671,7,The samples helped us win the specification.
+F1364,O00536,1,The truck missed our time slot.
+F1365,O03347,7,The billing team resolved our query.
+F1366,O04697,10,Support found a solution.
+F1367,O06957,9,The sample matched the order.
+F1368,O00812,9,The sample matched the order.
+F1369,O05192,7,Clear invoice and easy reconciliation.
+F1370,O03498,10,Our contact explained the options.
+F1371,O04543,10,The truck arrived as promised.
+F1372,O03289,10,Our contact explained the options.
+F1373,O00042,8,Support found a solution.
+F1374,O03124,7,Thank you.
+F1375,O03721,10,The sample matched the order.
+F1376,O02211,7,Delivery was on time.
+F1377,O00685,10,Support found a solution.
+F1378,O04905,3,We are still waiting for a sample.
+F1379,O02312,8,The billing team resolved our query.
+F1380,O05699,2,Our contact never returned the call.
+F1381,O02297,6,The panels had scratches.
+F1382,O00758,9,Thank you.
+F1383,O06482,9,Excellent glass finish.
+F1384,O00888,10,The panels look great.
+F1385,O07176,8,Support found a solution.
+F1386,O03704,10,The samples helped us win the specification.
+F1387,O03050,7,The samples helped us win the specification.
+F1388,O04455,9,Delivery was on time.
+F1389,O05014,10,We could track our shipment.
+F1390,O05521,10,We could track our shipment.
+F1391,O03667,10,Thank you.
+F1392,O05139,9,The samples helped us win the specification.
+F1393,O02938,6,The truck missed our time slot.
+F1394,O02353,9,Clear invoice and easy reconciliation.
+F1395,O06665,10,The sample matched the order.
+F1396,O03053,9,Our contact explained the options.
+F1397,O03972,8,Clear invoice and easy reconciliation.
+F1398,O01779,7,The samples helped us win the specification.
+F1399,O06566,2,The invoice included an unexpected fee.
+F1400,O06410,10,The samples helped us win the specification.
+F1401,O02095,10,Excellent glass finish.
+F1402,O07038,9,Delivery was on time.
+F1403,O04595,9,Support found a solution.
+F1404,O00193,2,The shipment was delayed again.
+F1405,O01856,3,We found defects on the glass.
+F1406,O06464,10,Our contact explained the options.
+F1407,O02673,6,The truck missed our time slot.
+F1408,O03297,8,The billing team resolved our query.
+F1409,O05386,10,The panels look great.
+F1410,O03261,8,The billing team resolved our query.
+F1411,O01958,10,The samples helped us win the specification.
+F1412,O05405,10,The truck arrived as promised.
+F1413,O00092,9,Support found a solution.
+F1414,O01251,8,The panels look great.
+F1415,O03906,10,We could track our shipment.
+F1416,O04925,10,Excellent glass finish.
+F1417,O06676,7,The billing team resolved our query.
+F1418,O03533,9,Thank you.
+F1419,O01353,7,Delivery was on time.
+F1420,O01309,7,The billing team resolved our query.
+F1421,O04819,10,Excellent glass finish.
+F1422,O02790,10,Our contact explained the options.
+F1423,O06011,7,The sample matched the order.
+F1424,O02818,1,The shipment was delayed again.
+F1425,O00772,9,The samples helped us win the specification.
+F1426,O00893,7,The panels look great.
+F1427,O04893,9,Delivery was on time.
+F1428,O00343,9,Clear invoice and easy reconciliation.
+F1429,O00119,2,Support took too long to reply.
+F1430,O01508,8,We could track our shipment.
+F1431,O01752,10,The billing team resolved our query.
+F1432,O01307,10,Support found a solution.
+F1433,O06207,1,The sample was the wrong shade.
+F1434,O01113,8,Support found a solution.
+F1435,O05874,4,The truck missed our time slot.
+F1436,O05578,7,Support found a solution.
+F1437,O00736,4,The sample was the wrong shade.
+F1438,O00420,7,The samples helped us win the specification.
+F1439,O02612,7,The truck arrived as promised.
+F1440,O02391,10,The billing team resolved our query.
+F1441,O05379,3,Support took too long to reply.
+F1442,O04501,4,The invoice included an unexpected fee.
+F1443,O04627,4,The truck missed our time slot.
+F1444,O00557,5,Our delivery arrived after the installation date.
+F1445,O04182,10,The truck arrived as promised.
+F1446,O05148,7,The samples helped us win the specification.
+F1447,O02288,5,The invoice included an unexpected fee.
+F1448,O04760,7,Our contact explained the options.
+F1449,O04709,9,The samples helped us win the specification.
+F1450,O02684,6,Our delivery arrived after the installation date.
+F1451,O06377,10,Excellent glass finish.
+F1452,O03933,10,Thank you.
+F1453,O00618,10,The samples helped us win the specification.
+F1454,O02424,10,Our contact explained the options.
+F1455,O01399,10,The samples helped us win the specification.
+F1456,O00567,3,We are still waiting for a sample.
+F1457,O02743,8,Excellent glass finish.
+F1458,O01382,8,The sample matched the order.
+F1459,O03566,2,Our contact never returned the call.
+F1460,O05119,10,Delivery was on time.
+F1461,O01478,2,We found defects on the glass.
+F1462,O03221,10,We could track our shipment.
+F1463,O02657,10,The truck arrived as promised.
+F1464,O07142,10,We could track our shipment.
+F1465,O05231,9,Excellent glass finish.
+F1466,O03549,8,Support found a solution.
+F1467,O05709,10,Excellent glass finish.
+F1468,O05823,10,Delivery was on time.
+F1469,O05429,10,We could track our shipment.
+F1470,O02284,10,Thank you.
+F1471,O06359,2,We found defects on the glass.
+F1472,O05042,10,Excellent glass finish.
+F1473,O01400,4,Our delivery arrived after the installation date.
+F1474,O04411,8,We could track our shipment.
+F1475,O05936,8,The sample matched the order.
+F1476,O06764,4,Our delivery arrived after the installation date.
+F1477,O06551,10,We could track our shipment.
+F1478,O03990,10,The billing team resolved our query.
+F1479,O06481,7,Delivery was on time.
+F1480,O04087,9,Our contact explained the options.
+F1481,O02220,10,Support found a solution.
+F1482,O00854,4,Our delivery arrived after the installation date.
+F1483,O00039,6,The invoice included an unexpected fee.
+F1484,O05901,10,The samples helped us win the specification.
+F1485,O02133,8,Support found a solution.
+F1486,O06706,9,The panels look great.
+F1487,O01518,6,We are still waiting for a sample.
+F1488,O05221,10,The samples helped us win the specification.
+F1489,O03536,9,The truck arrived as promised.
+F1490,O03040,4,The shipment was delayed again.
+F1491,O03286,9,Delivery was on time.
+F1492,O00020,7,Our contact explained the options.
+F1493,O06330,9,The sample matched the order.
+F1494,O05477,10,Excellent glass finish.
+F1495,O03840,9,The truck arrived as promised.
+F1496,O07098,9,Support found a solution.
+F1497,O01151,8,The samples helped us win the specification.
+F1498,O03946,2,Our contact never returned the call.
+F1499,O03025,9,The truck arrived as promised.
+F1500,O06055,7,Delivery was on time.
+F1501,O04952,4,Support took too long to reply.
+F1502,O06008,5,Our delivery arrived after the installation date.
+F1503,O02036,8,The billing team resolved our query.
+F1504,O03847,5,The shipment was delayed again.
+F1505,O02315,8,The truck arrived as promised.
+F1506,O05025,10,The sample matched the order.
+F1507,O05301,2,The panels had scratches.
+F1508,O02487,10,The truck arrived as promised.
+F1509,O04015,7,Our contact explained the options.
+F1510,O06175,9,The billing team resolved our query.
+F1511,O00205,2,The truck missed our time slot.
+F1512,O06966,8,Excellent glass finish.
+F1513,O07048,10,Clear invoice and easy reconciliation.
+F1514,O04217,10,The panels look great.
+F1515,O01669,3,The invoice included an unexpected fee.
+F1516,O05059,9,The panels look great.
+F1517,O04811,1,The invoice included an unexpected fee.
+F1518,O01199,3,Support took too long to reply.
+F1519,O00994,7,Our contact explained the options.
+F1520,O01244,9,The billing team resolved our query.
+F1521,O06165,7,The truck arrived as promised.
+F1522,O01413,9,The samples helped us win the specification.
+F1523,O03958,9,Clear invoice and easy reconciliation.
+F1524,O00437,7,The samples helped us win the specification.
+F1525,O00721,10,The sample matched the order.
+F1526,O01940,3,The shipment was delayed again.
+F1527,O00468,7,The sample matched the order.
+F1528,O06598,10,Delivery was on time.
+F1529,O03914,10,We could track our shipment.
+F1530,O04518,7,The sample matched the order.
+F1531,O04438,9,Excellent glass finish.
+F1532,O01917,7,Excellent glass finish.
+F1533,O02268,10,We could track our shipment.
+F1534,O03366,10,We could track our shipment.
+F1535,O05907,9,The panels look great.
+F1536,O03578,10,The billing team resolved our query.
+F1537,O04037,8,Clear invoice and easy reconciliation.
+F1538,O02717,6,The sample was the wrong shade.
+F1539,O00095,1,We were billed twice.
+F1540,O03986,9,Delivery was on time.
+F1541,O05247,9,Excellent glass finish.
+F1542,O01678,4,The panels had scratches.
+F1543,O02066,7,Delivery was on time.
+F1544,O05440,9,Clear invoice and easy reconciliation.
+F1545,O04381,10,The samples helped us win the specification.
+F1546,O04931,6,Our contact never returned the call.
+F1547,O06206,8,Thank you.
+F1548,O04469,8,Thank you.
+F1549,O04080,10,We could track our shipment.
+F1550,O05584,1,The shipment was delayed again.
+F1551,O06843,8,The samples helped us win the specification.
+F1552,O01548,8,The panels look great.
+F1553,O03951,8,The truck arrived as promised.
+F1554,O04568,7,The truck arrived as promised.
+F1555,O06990,10,The sample matched the order.
+F1556,O04961,10,Our contact explained the options.
+F1557,O03975,3,The shipment was delayed again.
+F1558,O02609,9,The sample matched the order.
+F1559,O03116,7,Our contact explained the options.
+F1560,O03078,3,The sample was the wrong shade.
+F1561,O04114,10,The truck arrived as promised.
+F1562,O01246,10,The billing team resolved our query.
+F1563,O02418,9,Our contact explained the options.
+F1564,O02773,9,The samples helped us win the specification.
+F1565,O01534,10,The billing team resolved our query.
+F1566,O04465,9,The sample matched the order.
+F1567,O04440,10,Delivery was on time.
+F1568,O00057,3,The panels had scratches.
+F1569,O02957,10,The truck arrived as promised.
+F1570,O04434,7,The billing team resolved our query.
+F1571,O05261,10,The truck arrived as promised.
+F1572,O03000,1,The truck missed our time slot.
+F1573,O05488,10,The panels look great.
+F1574,O03611,7,Our contact explained the options.
+F1575,O06309,10,The sample matched the order.
+F1576,O01364,9,Delivery was on time.
+F1577,O04038,2,We found defects on the glass.
+F1578,O04596,9,Excellent glass finish.
+F1579,O02934,2,Our contact never returned the call.
+F1580,O02196,9,The sample matched the order.
+F1581,O02667,10,Clear invoice and easy reconciliation.
+F1582,O00116,9,Thank you.
+F1583,O06401,9,The samples helped us win the specification.
+F1584,O00869,10,Delivery was on time.
+F1585,O04175,10,Excellent glass finish.
+F1586,O00248,10,The sample matched the order.
+F1587,O01466,3,Our delivery arrived after the installation date.
+F1588,O01108,9,The panels look great.
+F1589,O05164,9,Clear invoice and easy reconciliation.
+F1590,O04594,7,The truck arrived as promised.
+F1591,O01441,9,Our contact explained the options.
+F1592,O04331,9,The truck arrived as promised.
+F1593,O02401,7,Support found a solution.
+F1594,O03148,8,Excellent glass finish.
+F1595,O06200,9,Excellent glass finish.
+F1596,O02070,9,The panels look great.
+F1597,O05981,10,Clear invoice and easy reconciliation.
+F1598,O02130,10,Delivery was on time.
+F1599,O02814,10,The samples helped us win the specification.
+F1600,O03332,10,The sample matched the order.
+F1601,O00348,8,Excellent glass finish.
+F1602,O03871,8,The billing team resolved our query.
+F1603,O03464,1,We found defects on the glass.
+F1604,O05512,9,Thank you.
+F1605,O04785,10,The sample matched the order.
+F1606,O05559,9,The truck arrived as promised.
+F1607,O05152,8,Clear invoice and easy reconciliation.
+F1608,O03476,7,The truck arrived as promised.
+F1609,O06089,10,The panels look great.
+F1610,O01220,8,We could track our shipment.
+F1611,O00361,8,The sample matched the order.
+F1612,O02925,6,We were billed twice.
+F1613,O04658,7,We could track our shipment.
+F1614,O00909,4,The shipment was delayed again.
+F1615,O05085,8,The billing team resolved our query.
+F1616,O03845,10,Our contact explained the options.
+F1617,O00639,10,The panels look great.
+F1618,O02845,2,The invoice included an unexpected fee.
+F1619,O03891,10,Excellent glass finish.
+F1620,O06110,10,The truck arrived as promised.
+F1621,O06681,7,The panels look great.
+F1622,O01379,10,The samples helped us win the specification.
+F1623,O06530,6,We found defects on the glass.
+F1624,O04871,9,Support found a solution.
+F1625,O04461,9,Excellent glass finish.
+F1626,O01541,5,The truck missed our time slot.
+F1627,O04218,8,We could track our shipment.
+F1628,O06924,4,Support took too long to reply.
+F1629,O04570,5,The panels had scratches.
+F1630,O01682,8,Our contact explained the options.
+F1631,O02913,9,Excellent glass finish.
+F1632,O03821,10,The samples helped us win the specification.
+F1633,O00182,9,The billing team resolved our query.
+F1634,O02967,8,Support found a solution.
+F1635,O01685,9,The panels look great.
+F1636,O03096,9,Excellent glass finish.
+F1637,O01397,6,We are still waiting for a sample.
+F1638,O03258,4,We were billed twice.
+F1639,O05758,4,Support took too long to reply.
+F1640,O03172,7,We could track our shipment.
+F1641,O01666,7,We could track our shipment.
+F1642,O01130,7,Clear invoice and easy reconciliation.
+F1643,O02782,2,We are still waiting for a sample.
+F1644,O06814,1,The shipment was delayed again.
+F1645,O03920,10,The samples helped us win the specification.
+F1646,O02097,9,The samples helped us win the specification.
+F1647,O02051,3,Support took too long to reply.
+F1648,O05587,5,We are still waiting for a sample.
+F1649,O02966,9,The samples helped us win the specification.
+F1650,O03534,9,The truck arrived as promised.
+F1651,O03687,7,The panels look great.
+F1652,O05746,7,The panels look great.
+F1653,O06346,9,Clear invoice and easy reconciliation.
+F1654,O06599,9,The truck arrived as promised.
+F1655,O04842,4,The truck missed our time slot.
+F1656,O02615,9,Clear invoice and easy reconciliation.
+F1657,O06632,9,The samples helped us win the specification.
+F1658,O05947,5,We were billed twice.
+F1659,O06771,8,Excellent glass finish.
+F1660,O02381,9,The billing team resolved our query.
+F1661,O05886,7,The samples helped us win the specification.
+F1662,O01859,7,Excellent glass finish.
+F1663,O00597,8,The truck arrived as promised.
+F1664,O03319,10,Excellent glass finish.
+F1665,O01876,8,Excellent glass finish.
+F1666,O00684,10,Clear invoice and easy reconciliation.
+F1667,O01883,1,We found defects on the glass.
+F1668,O01561,9,Our contact explained the options.
+F1669,O03908,7,The truck arrived as promised.
+F1670,O00619,7,Support found a solution.
+F1671,O04847,9,Delivery was on time.
+F1672,O04045,9,The samples helped us win the specification.
+F1673,O05427,10,Support found a solution.
+F1674,O06149,4,We found defects on the glass.
+F1675,O03044,10,Delivery was on time.
+F1676,O07187,10,Excellent glass finish.
+F1677,O01654,8,The billing team resolved our query.
+F1678,O00453,8,Excellent glass finish.
+F1679,O01420,10,The panels look great.
+F1680,O04802,3,Our contact never returned the call.
+F1681,O04607,2,The sample was the wrong shade.
+F1682,O01857,6,The invoice included an unexpected fee.
+F1683,O05608,9,Delivery was on time.
+F1684,O02301,9,We could track our shipment.
+F1685,O03279,7,Delivery was on time.
+F1686,O02321,9,Our contact explained the options.
+F1687,O04751,7,Clear invoice and easy reconciliation.
+F1688,O04066,9,Excellent glass finish.
+F1689,O06250,3,The truck missed our time slot.
+F1690,O07032,6,We are still waiting for a sample.
+F1691,O05464,8,The panels look great.
+F1692,O02430,10,Our contact explained the options.
+F1693,O02604,9,The panels look great.
+F1694,O01880,7,The samples helped us win the specification.
+F1695,O06902,10,The billing team resolved our query.
+F1696,O04844,8,Our contact explained the options.
+F1697,O03744,7,Excellent glass finish.
+F1698,O06237,8,The samples helped us win the specification.
+F1699,O03666,9,The billing team resolved our query.
+F1700,O02740,8,We could track our shipment.
+F1701,O03817,4,Support took too long to reply.
+F1702,O05257,8,The panels look great.
+F1703,O03408,8,The panels look great.
+F1704,O03560,10,Delivery was on time.
+F1705,O02208,9,We could track our shipment.
+F1706,O00338,5,We found defects on the glass.
+F1707,O03431,8,Our contact explained the options.
+F1708,O05441,7,We could track our shipment.
+F1709,O01515,6,The truck missed our time slot.
+F1710,O00846,10,The panels look great.
+F1711,O04119,9,The samples helped us win the specification.
+F1712,O00883,9,Excellent glass finish.
+F1713,O04034,10,Clear invoice and easy reconciliation.
+F1714,O05719,10,The sample matched the order.
+F1715,O06363,7,Support found a solution.
+F1716,O04028,9,Delivery was on time.
+F1717,O03882,10,The sample matched the order.
+F1718,O06711,7,Excellent glass finish.
+F1719,O00388,5,The sample was the wrong shade.
+F1720,O03947,1,We are still waiting for a sample.
+F1721,O05456,8,The samples helped us win the specification.
+F1722,O05988,6,The panels had scratches.
+F1723,O05843,8,The samples helped us win the specification.
+F1724,O06370,5,The invoice included an unexpected fee.
+F1725,O04840,8,We could track our shipment.
+F1726,O04860,9,Delivery was on time.
+F1727,O05197,7,Excellent glass finish.
+F1728,O06746,8,Delivery was on time.
+F1729,O03617,7,Our contact explained the options.
+F1730,O05225,9,Our contact explained the options.
+F1731,O03459,9,The billing team resolved our query.
+F1732,O00504,10,The samples helped us win the specification.
+F1733,O06522,10,The sample matched the order.
+F1734,O00600,10,The panels look great.
+F1735,O02874,10,The truck arrived as promised.
+F1736,O00759,10,The truck arrived as promised.
+F1737,O05531,9,Support found a solution.
+F1738,O01493,10,The samples helped us win the specification.
+F1739,O03937,8,Delivery was on time.
+F1740,O03052,10,The samples helped us win the specification.
+F1741,O02977,7,The panels look great.
+F1742,O06474,6,We found defects on the glass.
+F1743,O02510,10,Excellent glass finish.
+F1744,O02885,10,Delivery was on time.
+F1745,O01327,9,Excellent glass finish.
+F1746,O00074,9,The sample matched the order.
+F1747,O05734,7,Excellent glass finish.
+F1748,O00672,9,The billing team resolved our query.
+F1749,O00138,7,Excellent glass finish.
+F1750,O01606,9,Support found a solution.
+F1751,O05550,7,Our contact explained the options.
+F1752,O02302,8,Delivery was on time.
+F1753,O03468,10,The sample matched the order.
+F1754,O06685,9,Support found a solution.
+F1755,O01603,5,The invoice included an unexpected fee.
+F1756,O04042,9,The samples helped us win the specification.
+F1757,O05561,9,Thank you.
+F1758,O04212,10,The samples helped us win the specification.
+F1759,O01375,3,The invoice included an unexpected fee.
+F1760,O03889,7,Our contact explained the options.
+F1761,O03751,10,We could track our shipment.
+F1762,O00719,8,Our contact explained the options.
+F1763,O00325,9,The billing team resolved our query.
+F1764,O07170,7,The billing team resolved our query.
+F1765,O01194,1,We expected more.
+F1766,O02517,9,Delivery was on time.
+F1767,O06639,9,Thank you.
+F1768,O07034,9,The samples helped us win the specification.
+F1769,O00223,10,Delivery was on time.
+F1770,O06892,3,Our delivery arrived after the installation date.
+F1771,O06577,9,The samples helped us win the specification.
+F1772,O01119,8,The truck arrived as promised.
+F1773,O03713,9,The samples helped us win the specification.
+F1774,O03591,9,The sample matched the order.
+F1775,O02025,10,Our contact explained the options.
+F1776,O06285,10,We could track our shipment.
+F1777,O03974,9,Our contact explained the options.
+F1778,O04710,7,The samples helped us win the specification.
+F1779,O05226,10,Clear invoice and easy reconciliation.
+F1780,O05448,10,The samples helped us win the specification.
+F1781,O01938,10,We could track our shipment.
+F1782,O06643,5,We found defects on the glass.
+F1783,O03746,10,The samples helped us win the specification.
+F1784,O06690,9,Excellent glass finish.
+F1785,O05394,10,Delivery was on time.
+F1786,O03925,9,The sample matched the order.
+F1787,O02844,8,Clear invoice and easy reconciliation.
+F1788,O06041,7,Thank you.
+F1789,O01242,10,The sample matched the order.
+F1790,O02576,9,The samples helped us win the specification.
+F1791,O04629,7,Excellent glass finish.
+F1792,O06439,5,We expected more.
+F1793,O00496,10,We could track our shipment.
+F1794,O00942,7,We could track our shipment.
+F1795,O03784,3,The invoice included an unexpected fee.
+F1796,O06786,8,The truck arrived as promised.
+F1797,O02750,3,Our delivery arrived after the installation date.
+F1798,O05313,9,Support found a solution.
+F1799,O00382,7,Thank you.
+F0000,O01351,9,The samples helped us win the specification.
+F0001,O06876,6,Our delivery arrived after the installation date.
+F0002,O06502,8,The panels look great.
+F0003,O06861,9,Excellent glass finish.
+F0004,O04429,10,The billing team resolved our query.
+BAD0,O00382,-1,Invalid score.
+BAD1,O00382,11,Invalid score.
+BAD2,O00382,15,Invalid score.
+BAD3,O00382,12,Invalid score.
+ORPHAN0,MISSING,4,Unmatched survey.
+ORPHAN1,MISSING,4,Unmatched survey.
+ORPHAN2,MISSING,4,Unmatched survey.

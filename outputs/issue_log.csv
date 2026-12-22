@@ -1,0 +1,9 @@
+rule_id,issue,impact,priority,owner,expected,action,observed,test_result,follow_up
+Q01,Duplicate customer aliases,Inflated account counts,P2,CRM admin,72,Remap both IDs to one account and preserve both deal histories,72,Pass,Retest on next import
+Q02,Missing region,Unassigned sales,P2,Data steward,30,Populate region using the matched ERP account,30,Pass,Retest on next import
+Q03,Region mismatch,Sales assigned to wrong team,P1,Data steward,18,Use ERP as regional authority,18,Pass,Retest on next import
+Q04,Missing VAT,Unlinked customer history,P2,CRM admin,6,Match a unique normalised email or halt,6,Pass,Retest on next import
+Q05,Superseded deal revision,Inflated open pipeline,P1,Sales operations,24,Keep the latest revision for each deal,24,Pass,Retest on next import
+Q06,Duplicate survey,Double-counted opinion,P2,Customer insights,5,Retain one survey per response ID,5,Pass,Retest on next import
+Q07,Invalid survey score,Distorted NPS,P1,Customer insights,4,Quarantine scores outside 0 to 10,4,Pass,Awaiting source correction
+Q08,Unmatched survey,Unreliable attribution,P2,Customer insights,3,Quarantine and request an upstream ID fix,3,Pass,Awaiting source correction

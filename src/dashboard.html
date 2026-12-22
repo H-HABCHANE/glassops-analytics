@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlassOps • Sales and customer insights</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f7;color:#152e41;font:15px/1.45 Lato,Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,.shell{width:min(1200px,93%);margin:auto}
+header{background:#102f45;color:#fff}
+.row,nav,.brand,.filters,.panels,.metrics,.rank{display:flex;align-items:center;gap:14px}
+.row{justify-content:space-between}
+.brand{font-size:23px;font-weight:900;gap:10px;letter-spacing:-.7px}
+.brand span{color:#75e1c0}
+.brand svg{width:34px}
+.shell{display:flex;align-items:center;gap:46px}
+.stamp{margin-left:auto;color:#b8cbd7;font-size:13px}
+.stamp b{color:#75e1c0}
+.tag{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:1.5px;font-weight:900;color:#006962}
+button,select,input{font:inherit;cursor:pointer;background:white;color:#163d50;border:1px solid #cddbe0;padding:9px 13px;border-radius:6px;max-width:100%}
+button:hover{background:#e2f5f3}
+button:focus-visible,select:focus-visible{outline:3px solid #eeb661}
+nav{gap:20px}
+nav button{background:transparent;border:0;border-bottom:3px solid transparent;color:#cbd9e3;border-radius:0;font-size:14px;font-weight:bold;padding:23px 4px 20px}
+nav button:hover,nav button.active{background:transparent;color:#fff;border-color:#76dfc4}
+main{padding-top:26px}
+h1{font-size:31px;letter-spacing:-.9px;line-height:1.2;margin:4px 0 0}
+h2{font-size:19px;letter-spacing:-.3px;margin:0 0 4px}
+small,.sub,footer{color:#536b7d;font-size:13px}
+.filters{margin:20px 0;align-items:end;gap:12px;flex-wrap:wrap}
+.filters label{flex:1;color:#405c6e;font-size:12px;font-weight:700;min-width:120px}
+.filters select{margin-top:5px;display:block;width:100%;font-size:14px;min-height:39px}
+.filters button{font-size:14px;height:39px;color:#00736c;font-weight:bold}
+.metrics,.panels{display:grid;align-items:stretch;margin-bottom:16px;gap:16px}
+.metrics{grid-template-columns:repeat(4,1fr)}
+article{background:white;border:1px solid #dfe7ea;border-radius:12px;padding:20px 23px;min-width:0}
+.metrics article{padding:16px 21px}
+.metrics article:first-child{background:#14394f;color:white;border-color:#14394f}
+.metrics article:first-child small{color:#d2e6ef}
+.metrics article:first-child .tag{color:#7ee1c2}
+.big{font-size:34px;font-weight:900;letter-spacing:-1px;margin:4px 0}
+.panels{grid-template-columns:1.2fr 1fr}
+.equal{grid-template-columns:1fr 1fr}
+.callout{border-left:4px solid #008777;background:#e1f4ef;padding:14px 19px;margin:0 0 16px;line-height:1.55;border-radius:0 7px 7px 0}
+.callout strong{color:#00675e}
+.warn{color:#a54116;font-weight:bold}
+.x{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{text-align:left;padding:10px 9px;border-bottom:1px solid #e8eff1;font-size:14px}
+th{font-size:12px;color:#577084;font-weight:700}
+td.num,th.num{text-align:right}
+tr:last-child td{border-bottom:0}
+td button{font-size:14px;padding:4px 9px}
+.ranking .rank{gap:10px;margin-top:12px;font-size:14px}
+.rank b{width:63px;font-weight:bold}
+.rank em{text-align:right;font-size:13px;font-style:normal;width:80px}
+.track{background:#ecf2f5;flex:1;height:12px;border-radius:2px}
+.track i{display:block;height:100%;background:#16877f;border-radius:2px}
+.rank:first-child i{background:#135579}
+.link{color:#007467;background:none;border:0;font-weight:700;padding:0;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+aside{font-size:14px;overflow-wrap:anywhere}
+p{margin:8px 0 14px}
+blockquote{margin:10px 0;background:#eef5f7;padding:15px 19px;border-radius:7px;line-height:1.6}
+footer{margin:20px 0 24px;padding-top:13px;border-top:1px solid #d6e0e5}
+#trend{display:block;width:100%;margin-top:10px}
+.ok,.review{padding:3px 8px;border-radius:4px;color:#00675e;background:#e2f6ef;font-size:12px;font-weight:bold}
+.review{color:#9b461e;background:#fff0df}
+.scroll{max-height:360px;overflow:auto}
+.scroll th{position:sticky;top:0;background:white;z-index:1}
+.nowrap{white-space:nowrap}
+.dim{font-size:13px;color:#546a7a}
+.full{width:100%;margin:12px 0}
+details{margin-top:12px}
+summary{cursor:pointer;color:#00675e;font-weight:bold}
+td.wrap{white-space:normal;min-width:165px}
+.chartkey{display:inline-block;background:#15877f;width:10px;height:10px;border-radius:2px;margin:0 4px}
+
+@media(max-width:940px){.shell{gap:20px}
+.stamp{display:none}
+.metrics{grid-template-columns:1fr 1fr}
+.panels{grid-template-columns:1fr}
+nav{margin-left:auto}
+article{padding:16px}
+.metrics,.panels{gap:10px}
+}
+
+@media(max-width:600px){.shell{display:block;padding-top:12px}
+nav{justify-content:space-between;gap:6px}
+nav button{font-size:13px;padding:12px 1px}
+.filters{margin:13px 0}
+.metrics article{padding:12px}
+.big{font-size:26px}
+.row{align-items:flex-start;flex-wrap:wrap;gap:6px}
+h1{font-size:25px}
+main{padding-top:16px}
+.tag{font-size:10px;letter-spacing:1px}
+.filters label{min-width:42%}
+th,td{font-size:13px}
+}
+
+@media print{body{background:white}
+.shell{color:#000}
+nav,button,details,.filters{display:none}
+.panels{grid-template-columns:1fr 1fr}
+.metrics{grid-template-columns:repeat(4,1fr)}
+article{break-inside:avoid}
+*{print-color-adjust:exact}
+}
+
+</style>
+<header><div class="shell"><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="#66dbba" d="M1 7 11 2v25L1 32z"/><path fill="#97d3f0" d="M13 10 23 5v25l-10 5z"/><path fill="#fff" d="M25 5 35 0v25l-10 5z"/></svg><div>Glass<span>Ops</span></div></div>
+<nav><button class="active" onclick="switchView(0)">Sales & NPS</button><button onclick="switchView(1)">CRM quality</button><button onclick="switchView(2)">AI validation</button></nav>
+<div class="stamp"><b>Independent case study</b> &nbsp; / &nbsp; Simulated data</div></div></header>
+<main><div class="row"><div><span class="tag">Glass sales &nbsp; / &nbsp; Portfolio simulation</span><h1 id="headline"></h1></div><div class="dim">Hicham Habchane &nbsp; · &nbsp; Jan – Nov 2026</div></div>
+<section id="filters" class="filters"></section><div id="body"></div>
+<footer>GlassOps &nbsp; · &nbsp; Hicham Habchane &nbsp; / &nbsp; Fictional data and policies. No company records, live CRM connection or external services.</footer></main>
+<script>
+const data = /*DATA*/;
+const $ = id => document.getElementById(id),
+  num = x => x.toLocaleString("en-GB"),
+  money = x => x >= 1e6 ? "€" + (x / 1e6).toFixed(2) + "m" : "€" + num(x),
+  rate = (a, b) => b ? (a * 100 / b).toFixed(1) + "%" : "—",
+  sum = (a, k) => a.reduce((p, r) => p + r[k], 0),
+  safe = x => String(x).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;'),
+  signed = x => (x > 0 ? '+' : '') + x.toFixed(1),
+  nps = f => f.length ? signed(100 * sum(f, 9) / f.length) : '—',
+  card = (name, val, txt) => '<article><div class="tag">' + name + '</div><div class="big">' + val + '</div><small>' + txt + '</small></article>',
+  options = arr => arr.map(x => '<option>' + safe(x) + '</option>').join(''),
+  title = (t, s) => '<h2>' + t + '</h2><div class="sub">' + s + '</div>',
+  wrap = (heads, rows) => '<div class="x"><table><thead><tr>' + heads.map(h => '<th>' + h + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>',
+  flags = (good, t) => '<span class="' + (good ? 'ok' : 'review') + '">' + t + '</span>',
+  link = (text, action) => '<button class="link" onclick="' + action + '">' + safe(text) + '</button>';
+const dims = ['Region', 'Product', 'Market', 'Customer type'],
+  regions = [...new Set(data.deals.map(d => d[4]))].sort();
+let detailRows = [],
+  view = 0;
+function switchView(k) {
+  view = k;
+  document.querySelectorAll('nav button').forEach((el, j) => el.classList.toggle('active', j === k));
+  $('headline').textContent = ['Sales performance & customer feedback', 'CRM reconciliation & issue log', 'Knowledge assistant evaluation'][k];
+  $('filters').innerHTML = '';
+  if (!k) {
+    $('filters').innerHTML = dims.map((t, i) => '<label>' + t + '<select id="sel' + i + '" onchange="sales()">' + options(['All', ...[...new Set(data.deals.map(d => d[4 + i]))].sort()]) + '</select></label>').join('') + '<label>Period<select id="period" onchange="sales()">' + options(['Jan – Nov', 'Jan – Jun', 'Jul – Nov']) + '</select></label><button onclick="switchView(0)">Reset</button>';
+    sales();
+  } else if (k === 1) {
+    quality();
+  } else {
+    ai();
+  }
+}
+function goRegion(k) {
+  $('sel0').value = regions[k];
+  sales();
+}
+function sales() {
+  const p = $('period').selectedIndex,
+    filters = dims.map((_, i) => $('sel' + i).value);
+  const choose = r => filters.every((v, i) => v === 'All' || r[i + 4] === v) && (!p || (p === 1 ? r[3] < '2026-07' : r[3] >= '2026-07'));
+  const deals = data.deals.filter(choose),
+    f = data.feedback.filter(choose),
+    won = deals.filter(r => r[8] === 'Won'),
+    open = deals.filter(r => r[8] === 'Open'),
+    det = f.filter(r => r[9] === -1),
+    pro = f.filter(r => r[9] === 1);
+  const byRegion = regions.map((name, i) => {
+    const a = deals.filter(r => r[4] === name),
+      w = a.filter(r => r[8] === 'Won'),
+      b = f.filter(r => r[4] === name);
+    return {
+      name,
+      i,
+      n: a.length,
+      rev: sum(w, 9),
+      win: rate(w.length, a.filter(r => r[8] !== 'Open').length),
+      feedback: b.length,
+      nps: nps(b)
+    };
+  }).filter(x => x.n).sort((a, b) => b.rev - a.rev);
+  const themes = ['Delivery', 'Samples', 'Billing', 'Quality', 'Support', 'Other'].map(name => [name, det.filter(r => r[10] === name).length]).sort((a, b) => b[1] - a[1]);
+  const all = !p && filters.every(t => t === 'All'),
+    lead = themes[0];
+  const action = all ? '<strong>Investigate delivery in Iberia.</strong> The region leads won sales at €23.35m, yet NPS fell from +42.9 in Jan–Jun to −14.7 in Jul–Nov. Delivery appears in 77 of 92 late-period detractor responses. ' + link('Inspect Iberia, Jul–Nov', 'focusCase()') : f.length < 30 ? '<strong>Small sample.</strong> Broaden the filters before comparing customer scores.' : det.length ? '<strong>' + lead[0] + ' accounts for ' + rate(lead[1], det.length) + ' of detractor responses.</strong> Review the comments before drawing conclusions. A mention alone does not establish cause.' : 'No detractors in this selection.';
+  let bars = themes.map(([t, n]) => '<div class="rank"><b>' + t + '</b><span class="track"><i style="width:' + 100 * n / (det.length || 1) + '%"></i></span><em>' + n + ' · ' + rate(n, det.length) + '</em></div>').join('');
+  $('body').innerHTML = '<div class="metrics">' + card('Won sales', money(sum(won, 9)), num(won.length) + ' won opportunities') + card('Open pipeline', money(sum(open, 9)), num(open.length) + ' open opportunities') + card('Win rate', rate(won.length, deals.length - open.length), num(deals.length - open.length) + ' closed deals') + card('Net Promoter Score', nps(f), num(f.length) + ' survey responses') + '</div><div class="callout">' + action + '</div>' + '<div class="panels"><article>' + title('Regional scorecard', 'Select a region to filter the entire view.') + wrap(['Region', 'Won sales', 'Win rate', 'Surveys', 'NPS'], byRegion.map(t => '<tr><td>' + link(t.name, 'goRegion(' + t.i + ')') + '</td><td>' + money(t.rev) + '</td><td>' + t.win + '</td><td>' + t.feedback + '</td><td>' + flags(+t.nps >= 30, t.nps) + '</td></tr>').join('')) + '<p class="dim">NPS below +30 is highlighted for review in this simulation.</p></article><article>' + title('Detractor comments', num(det.length) + ' responses · ' + num(new Set(det.map(t => t[2])).size) + ' distinct accounts') + '<div class="ranking">' + bars + '</div></article></div>' + '<div class="panels"><article>' + title('Monthly NPS', 'Each point represents one month. Gaps indicate no responses.') + trend(f, p) + '<div class="dim">' + num(pro.length) + ' promoters &nbsp; / &nbsp; ' + num(f.length - det.length - pro.length) + ' passives &nbsp; / &nbsp; ' + num(det.length) + ' detractors</div></article>' + '<article>' + title('Voice of the customer', 'Choose a theme to inspect individual detractor responses.') + '<select class="full" id="theme" onchange="feedbackTable()">' + options(['All themes', ...themes.map(t => t[0])]) + '</select><div class="scroll" style="max-height:184px" id="quotes"></div></article></div>' + '<details><summary>Definitions and scope</summary><p>Won sales sum won opportunities. Open pipeline is unweighted. Win rate excludes open deals. NPS is the percentage scoring 9–10 minus the percentage scoring 0–6, with 7–8 retained in the denominator. This is a response-level measure. The survey is attributed to the opportunity month. Rules assign one primary theme per comment. The delivery pattern was deliberately simulated.</p></details>';
+  detailRows = det;
+  feedbackTable();
+}
+function focusCase() {
+  $('sel0').value = 'Iberia';
+  $('period').selectedIndex = 2;
+  sales();
+  $('theme').value = 'Delivery';
+  feedbackTable();
+}
+function feedbackTable() {
+  const a = detailRows.filter(r => $('theme').selectedIndex === 0 || r[10] === $('theme').value);
+  $('quotes').innerHTML = a.map(r => '<div><small>' + r[0] + ' · ' + r[3] + ' · ' + r[10] + ' · ' + r[8] + '/10</small><p>“' + safe(r[11]) + '”</p></div>').join('') || 'No matching comments.';
+}
+function trend(f, p) {
+  const months = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov'.split(' '),
+    picks = months.map((m, i) => [m, f.filter(r => +r[3].slice(-2) === i + 1)]).filter((_, i) => !p || (p == 1 ? i < 6 : i >= 6));
+  const y = n => 100 - .76 * n;
+  let svg = '<svg id="trend" viewBox="0 0 530 219" role="img" aria-label="Monthly net promoter scores">',
+    last = null;
+  for (const n of [-100, -50, 0, 50, 100]) svg += '<path d="M38 ' + y(n) + 'H526" stroke="' + (n ? '#e1e9ed' : '#93abb6') + '"/><text fill="#5b7280" font-size="12" y="' + (y(n) + 4) + '" x="30" text-anchor="end">' + n + '</text>';
+  picks.forEach(([m, b], i) => {
+    let x = 54 + 450 * i / (picks.length - 1),
+      v = +nps(b),
+      cy = y(v);
+    svg += '<text x="' + x + '" y="207" fill="#435f71" font-size="13" text-anchor="middle">' + m + '</text>';
+    if (!b.length) {
+      last = null;
+      return;
+    }
+    if (last) svg += '<path d="M' + last + 'L' + x + ' ' + cy + '" stroke="#10857a" stroke-width="3"/>';
+    svg += '<circle cx="' + x + '" cy="' + cy + '" r="4.3" fill="#0b786f"><title>' + m + ' ' + signed(v) + ' / ' + b.length + ' responses</title></circle><text y="' + (cy - 11) + '" x="' + x + '" fill="#0f4857" font-size="12" font-weight="bold" text-anchor="middle">' + Math.round(v) + '</text>';
+    last = x + ' ' + cy;
+  });
+  return svg + '</svg>';
+}
+function quality() {
+  $('body').innerHTML = '<div class="metrics">' + card('CRM records', '1,272', '1,200 matched accounts') + card('Exceptions', data.exceptions.length, '8 simulated issue types') + card('Stale pipeline', '€641,100', '24 older revisions excluded') + card('Survey records', '1,800', '12 duplicate or invalid rows removed') + '</div>' + '<div class="callout"><strong>Why it matters.</strong> Counting both deal revisions would inflate open pipeline by €641,100. Deduplicating on contact name could also lose legitimate transactions. Match account IDs first, then select the latest revision per deal.</div>' + '<article>' + title('Acceptance checks', 'Select a rule to inspect the records and follow-up. A pass means the expected number of exceptions was found.') + wrap(['Rule', 'Issue', 'Impact', 'Priority', 'Expected', 'Observed', 'Test'], data.tickets.map((t, i) => '<tr><td>' + link(t.rule_id, 'issue(' + i + ')') + '</td><td>' + t.issue + '</td><td>' + t.impact + '</td><td>' + t.priority + '</td><td>' + t.expected + '</td><td>' + t.observed + '</td><td>' + flags(t.test_result === 'Pass', t.test_result) + '</td></tr>').join('')) + '</article><br><div class="panels equal" id="issues"></div>';
+  issue(4);
+}
+function issue(i) {
+  const t = data.tickets[i],
+    rows = data.exceptions.filter(x => x.rule_id === t.rule_id);
+  $('issues').innerHTML = '<article>' + title(t.rule_id + ' · ' + t.issue, t.owner + ' / ' + t.priority) + '<blockquote>' + t.action + '</blockquote><b>Next step</b><p>' + t.follow_up + '</p></article><article class="scroll">' + wrap(['Source ID', 'Treatment'], rows.map(r => '<tr><td>' + safe(r.source_id) + '</td><td>' + safe(r.treatment) + '</td></tr>').join('')) + '</article>';
+}
+function ai() {
+  const a = data.qa;
+  $('body').innerHTML = '<div class="metrics">' + card('Test cases', a.length, '36 policy questions + 6 out of scope') + card('Top source', a.filter(x => x.expected !== 'REVIEW' && x.expected === x.retrieved).length + '/36', 'Applicable questions only') + card('Strict baseline', a.filter(x => +x.passed).length + '/42', 'Exact match or correct escalation') + card('With fallback', a.filter(x => +x.final_pass).length + '/42', 'Correct source or escalation') + '</div>' + '<div class="callout"><strong>Use the approved text when the model paraphrases.</strong> If a draft differs from policy, quote the retrieved source only above the similarity threshold. Route other cases for review. These are logged tests on a small development set.</div>' + '<div class="panels equal"><article>' + title('Test library', 'Select a question to trace it to the policy and final decision.') + '<select class="full" id="cases" onchange="qaList()">' + options(['All tests', 'Failed tests', 'Factory routing', 'Sample policy', 'Supplier invoices', 'Outside scope']) + '</select><div id="qaList" class="scroll" style="max-height:490px"></div></article><article id="example"></article></div><details><summary>Method and limitations</summary><p>MiniLM retrieves one of 12 fictional policy cards. Qwen2.5-0.5B generates a draft locally. The strict baseline accepts only exact text. The fallback uses a source excerpt at similarity ≥0.50 after scope checks. An exact quote can still be irrelevant. The same 42 questions informed the fallback, so these results do not estimate accuracy on new tickets. Re-run the Python assistant for new questions.</p></details>';
+  qaList();
+}
+function qaList() {
+  const j = $('cases').selectedIndex;
+  const ids = data.qa.map((q, i) => i).filter(i => {
+    const x = data.qa[i];
+    return !j || (j === 1 ? !+x.final_pass : j === 5 ? x.expected === 'REVIEW' : x.expected !== 'REVIEW' && x.expected[0] === 'RSI'[j - 2]);
+  });
+  $('qaList').innerHTML = ids.map(i => '<p>' + flags(+data.qa[i].final_pass, +data.qa[i].final_pass ? 'Pass' : 'Review') + ' <button style="text-align:left;white-space:normal;margin-top:4px" class="link" onclick="showCase(' + i + ')">' + safe(data.qa[i].question) + '</button></p>').join('');
+  showCase(ids[0]);
+}
+function showCase(i) {
+  const q = data.qa[i],
+    c = data.cards.find(x => x.id === q.retrieved);
+  $('example').innerHTML = title(q.question, 'Expected decision · ' + q.expected) + '<p class="tag">' + c.id + ' · ' + c.scope + ' · similarity ' + q.similarity + '</p><p>' + safe(c.answer) + '</p><small>' + c.owner + ' · revised ' + c.revision + '</small><hr style="border:0;border-top:1px solid #dce8ed;margin:18px 0"><b>Model draft</b><p>' + safe(q.draft || 'Skipped by the scope or confidence check.') + '</p><b>Final answer</b><blockquote>' + safe(q.final_answer) + '</blockquote>' + flags(+q.final_pass, q.method) + ' &nbsp; ' + q.final_id;
+}
+switchView(0);
+</script></html>

@@ -1,0 +1,24 @@
+// Create each measure separately. Filter Feedback via Deals[opportunity_id] 1 -> * Feedback[opportunity_id].
+Won Sales EUR = CALCULATE(SUM(Deals[amount_eur]), Deals[stage] = "Won")
+
+Open Pipeline EUR = CALCULATE(SUM(Deals[amount_eur]), Deals[stage] = "Open")
+
+Deals Won = CALCULATE(COUNTROWS(Deals), Deals[stage] = "Won")
+
+Deals Closed = CALCULATE(COUNTROWS(Deals), Deals[stage] IN {"Won", "Lost"})
+
+Win Rate = DIVIDE(COALESCE([Deals Won],0), [Deals Closed])
+
+Responses = COUNTROWS(Feedback)
+
+Promoters = CALCULATE(COUNTROWS(Feedback), Feedback[score] >= 9)
+
+Detractors = CALCULATE(COUNTROWS(Feedback), Feedback[score] <= 6)
+
+NPS = 100 * DIVIDE(COALESCE([Promoters],0) - COALESCE([Detractors],0), [Responses])
+
+Delivery Detractors = CALCULATE([Detractors], Feedback[theme] = "Delivery")
+
+Delivery Share = DIVIDE([Delivery Detractors], CALCULATE([Detractors], REMOVEFILTERS(Feedback[theme])))
+
+Data Exceptions = COUNTROWS(Exceptions)

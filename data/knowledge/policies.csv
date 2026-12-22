@@ -1,0 +1,13 @@
+id,scope,title,answer,owner,revision
+R01,Factory routing,Solar control glass for Northern Europe,Route Nordic solar control orders to Fjord Works for a capacity check.,Sales operations,2026-09
+R02,Factory routing,Laminated glass for French projects,Send French laminated glass enquiries to Loire Works for feasibility review.,Sales operations,2026-09
+R03,Factory routing,Insulating units for Italy and Spain,Send insulating unit requests for Italy or Spain to Riviera Works.,Sales operations,2026-09
+R04,Factory routing,Custom dimensions outside the catalogue,Refer oversized or bespoke dimensions to the technical desk before assigning a plant.,Technical desk,2026-09
+S01,Sample policy,Free standard sample limit,Each project may receive up to 3 standard samples free of charge.,Sales support,2026-10
+S02,Sample policy,Express sample freight,Obtain written customer approval for express delivery charges before dispatch.,Sales support,2026-10
+S03,Sample policy,Sample requests for special coatings,Ask the product manager to approve custom coating samples before production.,Product management,2026-10
+S04,Sample policy,Damaged samples on arrival,Request a photo and the shipment reference before issuing a replacement sample.,Sales support,2026-10
+I01,Supplier invoices,Missing purchase order number,Return the invoice to the supplier for a valid purchase order number.,Accounts payable,2026-08
+I02,Supplier invoices,Duplicate supplier invoice,Block the suspected duplicate and compare the supplier ID and invoice number with the ledger.,Accounts payable,2026-08
+I03,Supplier invoices,Invoice amount differs from purchase order,Place the invoice on hold and ask the buyer to reconcile the price difference.,Procurement,2026-08
+I04,Supplier invoices,Change to bank account details,Escalate bank detail changes to treasury for independent verification.,Treasury,2026-08

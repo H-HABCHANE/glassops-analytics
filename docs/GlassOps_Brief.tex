@@ -1,0 +1,60 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[margin=16mm,top=15mm,bottom=12mm]{geometry}
+\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}
+\usepackage{tgheros,microtype,tikz,xcolor,hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\definecolor{navy}{HTML}{14364A}\definecolor{teal}{HTML}{006F68}\definecolor{mint}{HTML}{E4F4EF}
+\definecolor{gray}{HTML}{456174}\definecolor{pale}{HTML}{DCEAF0}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={GlassOps | Sales and customer insights},pdfauthor={Hicham Habchane}}
+\renewcommand{\familydefault}{\sfdefault}\pagestyle{empty}\setlength{\parindent}{0pt}
+\newcommand{\labeltext}[1]{{\fontsize{9}{11}\selectfont\bfseries\color{teal}#1}}
+\newcommand{\heading}[1]{\par\vspace{15pt}{\fontsize{14}{16}\selectfont\bfseries #1}\par\vspace{6pt}}
+\newcommand{\note}[1]{{\fontsize{9.3}{11.7}\selectfont\color{gray}#1\par}}
+\newcommand{\measure}[3]{\begin{minipage}{.318\linewidth}\labeltext{#1}\par\vspace{3pt}{\fontsize{21}{23}\selectfont\bfseries #2}\par\vspace{4pt}\note{#3}\end{minipage}}
+\begin{document}
+\hyphenpenalty=10000\raggedright\color{navy}\fontsize{10.85}{15.3}\selectfont
+{\fontsize{16}{18}\selectfont\bfseries Glass\textcolor{teal}{Ops}}\hfill\labeltext{INDEPENDENT PORTFOLIO PROJECT \quad / \quad SIMULATED DATA}\par
+\vspace{7pt}{\color{teal}\hrule height 1.3pt}\vspace{14pt}
+{\fontsize{23}{26}\selectfont\bfseries Iberia leads sales, but customers\\are reporting delivery problems\par}
+\vspace{8pt}
+In this simulated glass business, Iberia booked \textbf{€23.35 million} from January to November 2026. Its Net Promoter Score was the lowest of four regions. The first operational check should be whether shipments arrived on the dates promised to customers.\par
+\vspace{13pt}
+\measure{TOTAL WON SALES}{€92.29m}{3,781 won opportunities}\hfill
+\measure{OPEN PIPELINE}{€24.69m}{1,000 active opportunities}\hfill
+\measure{OVERALL NPS}{+33.6}{1,800 survey responses}\par
+\vspace{15pt}{\color{pale}\hrule height 1.5pt}
+\heading{Where the customer experience changed}
+\begin{minipage}[t]{.615\linewidth}
+\raggedright\vspace{0pt}
+\labeltext{IBERIA \quad / \quad MONTHLY NET PROMOTER SCORE}\par
+\vspace{7pt}
+\begin{tikzpicture}[x=0.895cm,y=0.034cm,font=\fontsize{7.8}{9}\selectfont]
+\fill[mint] (5.5,-50) rectangle (10.4,81);
+\foreach \y in {-40,0,40,80}{
+\draw[gray!25,thin](-.1,\y)--(10.4,\y);
+\node[left,text=gray] at (-.1,\y){\y};}
+\draw[gray!70](-.1,0)--(10.4,0);
+\draw[teal,line width=1.6pt,line join=round] plot coordinates {(0,33.3)(1,65.1)(2,37.5)(3,41.1)(4,46.3)(5,34.8)(6,6.2)(7,-32.7)(8,-4.2)(9,-36.1)(10,-2.3)};
+\foreach \x/\y/\m in {0/33.3/Jan,1/65.1/Feb,2/37.5/Mar,3/41.1/Apr,4/46.3/May,5/34.8/Jun,6/6.2/Jul,7/-32.7/Aug,8/-4.2/Sep,9/-36.1/Oct,10/-2.3/Nov}{
+\fill[teal](\x,\y)circle(2.2pt);
+\node[below,text=gray]at(\x,-52){\m};}
+\node[teal,font=\bfseries\small] at(8,59){Jul--Nov};
+\end{tikzpicture}\par\vspace{5pt}
+\note{NPS fell from +42.9 in January--June (273 responses) to $-$14.7 in July--November (211 responses).}
+\end{minipage}\hfill
+\begin{minipage}[t]{.35\linewidth}\raggedright\vspace{0pt}
+\labeltext{JULY--NOVEMBER}\par\vspace{5pt}
+{\fontsize{21}{23}\selectfont\bfseries 77 of 92}\par\vspace{3pt}
+detractor responses mentioned delivery.\par\vspace{7pt}
+{\color{gray}\itshape “Our delivery arrived after the installation date.”}\par\vspace{5pt}
+\note{Survey F0001, August 2026. The 92 responses came from 85 accounts.}
+\end{minipage}\par\vspace{14pt}
+\setlength{\fboxsep}{9pt}
+\colorbox{mint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\textbf{\color{teal}Recommended action}\quad Ask Sales Operations to match the 77 comments to shipment dates, then compare late deliveries by route and product. Track the on-time delivery rate alongside NPS. The comments indicate a pattern, but do not establish its cause.}}\par
+\heading{Two checks that changed the analysis}
+\textbf{CRM reconciliation}\quad SQL matched 1,272 CRM records to 1,200 accounts. Keeping the latest version of each opportunity removed 24 outdated records that inflated open pipeline by \textbf{€641,100}. Eight data checks flagged 162 exceptions. The issue log records an owner, impact and follow-up for each rule.\par\vspace{7pt}
+\textbf{AI answer validation}\quad A local assistant searched 12 fictional policies covering factory routing, samples and invoices. Quoting an approved passage when a draft diverged improved correct source selection or escalation from \textbf{19/42 to 40/42} on the same development set. Two oversized-panel questions still required human review. A separate set of questions is needed before deployment.\par
+\vspace{15pt}{\color{pale}\hrule height 1.5pt}\vspace{7pt}
+\note{Python, SQL, Excel, MiniLM and Qwen. AI-assisted implementation with synthetic records and policies. NPS is the percentage of promoters minus the percentage of detractors. All financial figures describe a fictional scenario.}
+\vspace{7pt}\textbf{Hicham Habchane}\hfill\href{mailto:hicham.habchane@etudiant.univ-perp.fr}{hicham.habchane@etudiant.univ-perp.fr}\hfill\href{https://github.com/H-HABCHANE}{github.com/H-HABCHANE}
+\end{document}

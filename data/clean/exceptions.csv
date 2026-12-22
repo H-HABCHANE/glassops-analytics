@@ -1,0 +1,163 @@
+rule_id,source_id,treatment
+Q01,X0000,Map alias to A0000
+Q01,X0001,Map alias to A0001
+Q01,X0002,Map alias to A0002
+Q01,X0003,Map alias to A0003
+Q01,X0004,Map alias to A0004
+Q01,X0005,Map alias to A0005
+Q01,X0006,Map alias to A0006
+Q01,X0007,Map alias to A0007
+Q01,X0008,Map alias to A0008
+Q01,X0009,Map alias to A0009
+Q01,X0010,Map alias to A0010
+Q01,X0011,Map alias to A0011
+Q01,X0012,Map alias to A0012
+Q01,X0013,Map alias to A0013
+Q01,X0014,Map alias to A0014
+Q01,X0015,Map alias to A0015
+Q01,X0016,Map alias to A0016
+Q01,X0017,Map alias to A0017
+Q01,X0018,Map alias to A0018
+Q01,X0019,Map alias to A0019
+Q01,X0020,Map alias to A0020
+Q01,X0021,Map alias to A0021
+Q01,X0022,Map alias to A0022
+Q01,X0023,Map alias to A0023
+Q01,X0024,Map alias to A0024
+Q01,X0025,Map alias to A0025
+Q01,X0026,Map alias to A0026
+Q01,X0027,Map alias to A0027
+Q01,X0028,Map alias to A0028
+Q01,X0029,Map alias to A0029
+Q01,X0030,Map alias to A0030
+Q01,X0031,Map alias to A0031
+Q01,X0032,Map alias to A0032
+Q01,X0033,Map alias to A0033
+Q01,X0034,Map alias to A0034
+Q01,X0035,Map alias to A0035
+Q01,X0036,Map alias to A0036
+Q01,X0037,Map alias to A0037
+Q01,X0038,Map alias to A0038
+Q01,X0039,Map alias to A0039
+Q01,X0040,Map alias to A0040
+Q01,X0041,Map alias to A0041
+Q01,X0042,Map alias to A0042
+Q01,X0043,Map alias to A0043
+Q01,X0044,Map alias to A0044
+Q01,X0045,Map alias to A0045
+Q01,X0046,Map alias to A0046
+Q01,X0047,Map alias to A0047
+Q01,X0048,Map alias to A0048
+Q01,X0049,Map alias to A0049
+Q01,X0050,Map alias to A0050
+Q01,X0051,Map alias to A0051
+Q01,X0052,Map alias to A0052
+Q01,X0053,Map alias to A0053
+Q01,X0054,Map alias to A0054
+Q01,X0055,Map alias to A0055
+Q01,X0056,Map alias to A0056
+Q01,X0057,Map alias to A0057
+Q01,X0058,Map alias to A0058
+Q01,X0059,Map alias to A0059
+Q01,X0060,Map alias to A0060
+Q01,X0061,Map alias to A0061
+Q01,X0062,Map alias to A0062
+Q01,X0063,Map alias to A0063
+Q01,X0064,Map alias to A0064
+Q01,X0065,Map alias to A0065
+Q01,X0066,Map alias to A0066
+Q01,X0067,Map alias to A0067
+Q01,X0068,Map alias to A0068
+Q01,X0069,Map alias to A0069
+Q01,X0070,Map alias to A0070
+Q01,X0071,Map alias to A0071
+Q02,C0000,Fill from ERP: France
+Q02,C0001,Fill from ERP: Iberia
+Q02,C0002,Fill from ERP: Italy
+Q02,C0003,Fill from ERP: Nordics
+Q02,C0004,Fill from ERP: France
+Q02,C0005,Fill from ERP: Iberia
+Q02,C0006,Fill from ERP: Italy
+Q02,C0007,Fill from ERP: Nordics
+Q02,C0008,Fill from ERP: France
+Q02,C0009,Fill from ERP: Iberia
+Q02,C0010,Fill from ERP: Italy
+Q02,C0011,Fill from ERP: Nordics
+Q02,C0012,Fill from ERP: France
+Q02,C0013,Fill from ERP: Iberia
+Q02,C0014,Fill from ERP: Italy
+Q02,C0015,Fill from ERP: Nordics
+Q02,C0016,Fill from ERP: France
+Q02,C0017,Fill from ERP: Iberia
+Q02,C0018,Fill from ERP: Italy
+Q02,C0019,Fill from ERP: Nordics
+Q02,C0020,Fill from ERP: France
+Q02,C0021,Fill from ERP: Iberia
+Q02,C0022,Fill from ERP: Italy
+Q02,C0023,Fill from ERP: Nordics
+Q02,C0024,Fill from ERP: France
+Q02,C0025,Fill from ERP: Iberia
+Q02,C0026,Fill from ERP: Italy
+Q02,C0027,Fill from ERP: Nordics
+Q02,C0028,Fill from ERP: France
+Q02,C0029,Fill from ERP: Iberia
+Q03,C0030,Replace with ERP: Italy
+Q03,C0031,Replace with ERP: Nordics
+Q03,C0032,Replace with ERP: France
+Q03,C0033,Replace with ERP: Iberia
+Q03,C0034,Replace with ERP: Italy
+Q03,C0035,Replace with ERP: Nordics
+Q03,C0036,Replace with ERP: France
+Q03,C0037,Replace with ERP: Iberia
+Q03,C0038,Replace with ERP: Italy
+Q03,C0039,Replace with ERP: Nordics
+Q03,C0040,Replace with ERP: France
+Q03,C0041,Replace with ERP: Iberia
+Q03,C0042,Replace with ERP: Italy
+Q03,C0043,Replace with ERP: Nordics
+Q03,C0044,Replace with ERP: France
+Q03,C0045,Replace with ERP: Iberia
+Q03,C0046,Replace with ERP: Italy
+Q03,C0047,Replace with ERP: Nordics
+Q04,C0060,Unique email match: A0060
+Q04,C0061,Unique email match: A0061
+Q04,C0062,Unique email match: A0062
+Q04,C0063,Unique email match: A0063
+Q04,C0064,Unique email match: A0064
+Q04,C0065,Unique email match: A0065
+Q05,O00000,Discard revision 1
+Q05,O00001,Discard revision 1
+Q05,O00002,Discard revision 1
+Q05,O00003,Discard revision 1
+Q05,O00004,Discard revision 1
+Q05,O00005,Discard revision 1
+Q05,O00006,Discard revision 1
+Q05,O00007,Discard revision 1
+Q05,O00008,Discard revision 1
+Q05,O00009,Discard revision 1
+Q05,O00010,Discard revision 1
+Q05,O00011,Discard revision 1
+Q05,O00012,Discard revision 1
+Q05,O00013,Discard revision 1
+Q05,O00014,Discard revision 1
+Q05,O00015,Discard revision 1
+Q05,O00016,Discard revision 1
+Q05,O00017,Discard revision 1
+Q05,O00018,Discard revision 1
+Q05,O00019,Discard revision 1
+Q05,O00020,Discard revision 1
+Q05,O00021,Discard revision 1
+Q05,O00022,Discard revision 1
+Q05,O00023,Discard revision 1
+Q07,BAD0,Exclude from NPS
+Q07,BAD1,Exclude from NPS
+Q07,BAD2,Exclude from NPS
+Q07,BAD3,Exclude from NPS
+Q06,F0000,Exclude from NPS
+Q06,F0001,Exclude from NPS
+Q06,F0002,Exclude from NPS
+Q06,F0003,Exclude from NPS
+Q06,F0004,Exclude from NPS
+Q08,ORPHAN0,Exclude from NPS
+Q08,ORPHAN1,Exclude from NPS
+Q08,ORPHAN2,Exclude from NPS
