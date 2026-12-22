@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from pipeline import DATA, OUT, build, read_csv
 from review import decide
 from snapshot import summary
+from uncertainty import interval, table
 
 
 class DataTests(unittest.TestCase):
@@ -99,6 +100,31 @@ class DataTests(unittest.TestCase):
         finally:
             self.db.execute("ROLLBACK TO multi")
             self.db.execute("RELEASE multi")
+
+
+class UncertaintyTests(unittest.TestCase):
+    def test_published_table(self):
+        got = [
+            {k: str(v) for k, v in r.items()} for r in table(read_csv(DATA / "clean/feedback.csv"))
+        ]
+        self.assertEqual(got, read_csv(OUT / "nps_uncertainty.csv"))
+
+    def test_only_iberia_moves(self):
+        rows = read_csv(OUT / "nps_uncertainty.csv")
+        moved = [
+            (r["scope"], r["region"])
+            for r in rows
+            if float(r["high_95"]) < 0 or float(r["low_95"]) > 0
+        ]
+        self.assertEqual(moved, [("All responses", "Iberia")])
+
+    def test_no_change_when_votes_are_constant(self):
+        rows = [
+            {"account_id": str(i), "month": m, "nps_vote": "1"}
+            for i in range(20)
+            for m in ["2026-03", "2026-09"]
+        ]
+        self.assertEqual(interval(rows, draws=100), (100, 100, 0, 0, 0))
 
 
 class ReportingTests(unittest.TestCase):

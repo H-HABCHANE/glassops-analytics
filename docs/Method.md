@@ -17,6 +17,12 @@ The account crosswalk retains aliases. The pipeline stops if an account cannot b
 
 **Comment themes** use a transparent first-match rule, in order of delivery, samples, billing, quality and support. Other text stays unclassified in Other. One comment receives one theme. Repeated templates and predefined categories make this a demonstration of qualitative coding. Review a sample of new verbatims before applying these rules to another collection.
 
+## Is the NPS change larger than sampling noise?
+
+`src/uncertainty.py` compares January–June with July–November in each region. It resamples accounts 2,000 times with a fixed seed and reports the 2.5th and 97.5th percentiles of the change. Resampling accounts keeps the responses of one customer together.
+
+The calculation is repeated without the comments classified as Delivery. In Iberia the change moves from −57.5 to −12.1 points. Removing a theme also removes its satisfied customers, so this is a description and not a causal estimate. The split date was chosen after looking at the trend and eight intervals are reported without a multiple-comparison correction. With a real survey, response bias would add uncertainty that this interval does not measure.
+
 ## Reproduce Q05 and verify the fix
 
 1. Pick a source ID in Exceptions with rule Q05. Locate the two revisions in crm_opportunities.csv.

@@ -1,0 +1,22 @@
+name: Tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt -r requirements-figures.txt
+      - name: Rebuild the reports and run the tests
+        run: python run.py
+      - name: Published CSV and HTML files match the sources
+        run: git diff --exit-code -- data outputs/*.csv outputs/GlassOps.html
+      - name: Figures
+        run: python src/figures.py

@@ -1,0 +1,9 @@
+scope,region,responses_jan_jun,responses_jul_nov,nps_jan_jun,nps_jul_nov,change,low_95,high_95
+All responses,France,246,212,35.0,42.0,7.0,-6.7,19.6
+All responses,Iberia,273,211,42.9,-14.7,-57.5,-72.0,-42.9
+All responses,Italy,216,214,40.7,47.2,6.5,-6.8,19.8
+All responses,Nordics,222,206,37.4,35.0,-2.4,-16.5,11.9
+Without delivery comments,France,200,164,33.0,43.9,10.9,-3.5,24.9
+Without delivery comments,Iberia,218,89,41.3,29.2,-12.1,-31.9,5.8
+Without delivery comments,Italy,168,169,41.7,45.6,3.9,-11.9,19.4
+Without delivery comments,Nordics,175,160,37.7,31.9,-5.8,-21.2,9.6
